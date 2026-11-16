@@ -6,236 +6,236 @@
     <atom:link href="https://juns9990.github.io/vela/vela-rss.xml" rel="self" type="application/rss+xml" />
     <description>매주 월요일 자동 발행되는 AI 매거진. 파편을 매거진으로, 신호를 항해로.</description>
     <language>ko</language>
-    <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
-    <lastBuildDate>Mon, 09 Nov 2026 09:21:44 +0900</lastBuildDate>
+    <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
+    <lastBuildDate>Mon, 16 Nov 2026 09:33:30 +0900</lastBuildDate>
     <generator>Vela Weekly Collector</generator>
     <ttl>10080</ttl>
     <item>
-      <title>[Cover] Attention in transformers, visually explained</title>
+      <title>[Cover] Let&apos;s build GPT · 처음부터 만드는 GPT</title>
       <link>https://juns9990.github.io/vela/vela-prototype.html</link>
-      <guid isPermaLink="false">vela-cover-2026-W46</guid>
-      <description>이번 주 Vela가 추천하는 깊이 있는 강의. 3Blue1Brown의 시그니처.</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
+      <guid isPermaLink="false">vela-cover-2026-W47</guid>
+      <description>이번 주 Vela가 추천하는 깊이 있는 강의. Andrej Karpathy의 시그니처.</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
       <category>Cover Story</category>
     </item>
     <item>
-      <title>[LLM] Watch the winning trailer from the Future Vision XPRIZE, The Gifted.</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/winner-future-vision-xprize/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/winner-future-vision-xprize/</guid>
-      <description>Watch the winning trailer from the Future Vision XPRIZE, The Gifted.</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
+      <title>[Vision] Agentic cheminformatics with Google Antigravity</title>
+      <link>https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/</guid>
+      <description>Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
+      <category>Vision</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">DeepMind</source>
+    </item>
+    <item>
+      <title>[LLM] Google Cloud launches Gemini for healthcare.</title>
+      <link>https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/</guid>
+      <description>Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
       <category>LLM</category>
       <source url="https://juns9990.github.io/vela/vela-prototype.html">Google AI</source>
     </item>
     <item>
-      <title>[Tool] The latest AI news we announced in September 2026</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026/</guid>
-      <description>A video showing the September AI updates</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
-      <category>Tool</category>
+      <title>[Agent] Introducing AlphaProof Code: a breakthrough in verifying complex software at depth</title>
+      <link>https://deepmind.google/blog/introducing-alphaproof-code/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/introducing-alphaproof-code/</guid>
+      <description>AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
+      <category>Agent</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">DeepMind</source>
+    </item>
+    <item>
+      <title>[Infra] ArchSpace: Recording, Reviewing, and Referencing LLM Architecture Research</title>
+      <link>https://arxiv.org/abs/2611.17332v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.17332v1</guid>
+      <description>Model architecture shapes the scaling behavior, training efficiency, and inference cost of LLMs, making it a central focus of both industry and academia. In industry, teams such as those behind DeepSeek, Qwen, and Kimi routinely introduce architectural innovations, yet public rep</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
+      <category>Infra</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
+    </item>
+    <item>
+      <title>[Audio] XBot-Omni: An Omni-Modal Model for Embodied Understanding and Interaction</title>
+      <link>https://arxiv.org/abs/2611.17160v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.17160v1</guid>
+      <description>Embodied interaction requires an agent to integrate multimodal perception with verbal and nonverbal behaviors to effectively communicate its intentions, including speech, body motion, and facial expressions. We present XBot-Omni, a Thinker--Talker--Actor architecture that extends</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
+      <category>Audio</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
+    </item>
+    <item>
+      <title>[Vision] Gemini Robotics 2.5 accelerates real-world general dexterity</title>
+      <link>https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/</guid>
+      <description>Our most capable vision-language-action model enhances robot dexterity, reliability, and safety</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
+      <category>Vision</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">DeepMind</source>
+    </item>
+    <item>
+      <title>[LLM] Gemini Decisions API: Fast, calibrated multimodal decisions</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/</guid>
+      <description>Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
+      <category>LLM</category>
       <source url="https://juns9990.github.io/vela/vela-prototype.html">Google AI</source>
     </item>
     <item>
-      <title>[Vision] Southeast Asia’s digital economy to hit $368 billion</title>
-      <link>https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/</link>
-      <guid isPermaLink="true">https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/</guid>
-      <description>Cover image for the e-Conomy SEA 2026 report titled Building the intelligent economy by Google, Temasek, and Bain and Company. A 3D illustration features a glowing yellow star surrounded by miniature scenes representing digital sectors, inc</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
-      <category>Vision</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">Google AI</source>
+      <title>[Robotics] HEIR: Harness Egocentric Intent for Human-Robot Interactions</title>
+      <link>https://arxiv.org/abs/2611.17238v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.17238v1</guid>
+      <description>For robots to assist, serve, and collaborate with humans, they must not only interpret human requests conveyed through language and multimodal intentional cues, but also execute long-horizon tasks that interleave navigation and manipulation. In this paper, we introduce HEIR, a re</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
+      <category>Robotics</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
+    </item>
+    <item>
+      <title>[Agent] AgentSSL: Can MLE Agents Leverage Unlabeled Data?</title>
+      <link>https://arxiv.org/abs/2611.17323v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.17323v1</guid>
+      <description>Applying machine learning systems to new domains introduces bottlenecks in both labeled data acquisition and manual pipeline engineering. While recent MLE agents show promise in automating pipeline design, they have been studied almost exclusively in fully supervised settings, le</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
+      <category>Agent</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
     </item>
     <item>
       <title>[Infra] H3 Max: Built with fal Inference and Training</title>
       <link>https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/</link>
       <guid isPermaLink="true">https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/</guid>
       <description>H3 Max generates a 5-second video in under 3 seconds. In our human preference evaluations against twelve leading video models, it ranks first on quality, prompt understanding, and aesthetics. Independent benchmarks from Artificial Analysis </description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
       <category>Infra</category>
       <source url="https://juns9990.github.io/vela/vela-prototype.html">fal</source>
-    </item>
-    <item>
-      <title>[Audio] Code-Switching Detection via Language-Selective Dimensions in Speech Foundation Models</title>
-      <link>https://machinelearning.apple.com/research/code-switching-detection</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/code-switching-detection</guid>
-      <description>Code-switching (CS), the alternation between languages within an utterance, is common in multilingual speech but underrepresented in pretraining corpora. Increasing CS coverage requires finding relevant utterances in large speech collection</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
-      <category>Audio</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">Apple ML</source>
-    </item>
-    <item>
-      <title>[Robotics] Social Humanoid: Socially Responsive Human-Humanoid Interaction</title>
-      <link>https://arxiv.org/abs/2611.08407v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.08407v1</guid>
-      <description>Humanoid robots are typically trained as solitary agents, leaving them unable to coordinate physically with human partners who naturally anticipate and adjust to one another. To bridge this gap, we present Social Humanoid, a hierarchical system that generates and executes sociall</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
-      <category>Robotics</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
-    </item>
-    <item>
-      <title>[LLM] Introducing Playground: Create and play custom games</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/</guid>
-      <description>Overview of Playground</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
-      <category>LLM</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">Google AI</source>
-    </item>
-    <item>
-      <title>[Tool] StepBack: Step-Level Error-Localized Resampling for Efficient Test-Time Reasoning</title>
-      <link>https://arxiv.org/abs/2611.08403v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.08403v1</guid>
-      <description>Self-consistency (SC) is a widely used decoding strategy for improving chain-of-thought reasoning, but it requires sampling many complete reasoning trajectories with a preset budget. Its efficient variants reduce the cost mainly by stopping full-trajectory sampling early or distr</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
-      <category>Tool</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
-    </item>
-    <item>
-      <title>[Vision] The latest AI news we announced in October 2026</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/</guid>
-      <description>Animated carousel of images from AI posts in October</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
-      <category>Vision</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">Google AI</source>
-    </item>
-    <item>
-      <title>[Agent] Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents</title>
-      <link>https://machinelearning.apple.com/research/selection-structured-reasoning</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/selection-structured-reasoning</guid>
-      <description>Multimodal agents commonly generate freeform reasoning before each action. For small models, limited model capacity can result in lengthy reasoning that provides little useful guidance for action generation while incurring substantial infer</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
-      <category>Agent</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">Apple ML</source>
-    </item>
-    <item>
-      <title>[LLM] Our newest AI Quest: Mapping the human brain</title>
-      <link>https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/</link>
-      <guid isPermaLink="true">https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/</guid>
-      <description>An illustration of a planet rotating to show various cartoon figures waving. At the top is the text &quot;AI Quests&quot;</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
-      <category>LLM</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">Google AI</source>
-    </item>
-    <item>
-      <title>[Vision] VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding</title>
-      <link>https://arxiv.org/abs/2611.08449v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.08449v1</guid>
-      <description>Models for physical AI tasks, such as robotics and autonomous driving, need not reason solely in language. They can use visual plans--points, bounding boxes, and trajectories--to represent spatial goals and anticipate motion. However, autoregressive vision-language models generat</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
-      <category>Vision</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
-    </item>
-    <item>
-      <title>[Infra] Introducing H3 Max by fal</title>
-      <link>https://blog.fal.ai/introducing-h3-max-by-fal/</link>
-      <guid isPermaLink="true">https://blog.fal.ai/introducing-h3-max-by-fal/</guid>
-      <description>Announcing H3 Max, a post-trained version of MiniMax H3 developed by fal Research and optimized for maximum speed by fal s inference team. In our human preference evaluations, H3 Max ranks #1 across overall quality, prompt understanding, an</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
-      <category>Infra</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">fal</source>
-    </item>
-    <item>
-      <title>[Robotics] Latent RL Priors for Data-Efficient Dexterous Manipulation</title>
-      <link>https://arxiv.org/abs/2611.08458v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.08458v1</guid>
-      <description>Learning dexterous manipulation from limited visual demonstrations is challenging because policies must acquire both perceptual grounding and precise control, while reinforcement learning (RL) in simulation can acquire rich control behaviors from large-scale interaction with priv</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
-      <category>Robotics</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
-    </item>
-    <item>
-      <title>[Agent] Cities Worldwide Build and Scale AI Services With NVIDIA Physical and Agentic AI</title>
-      <link>https://blogs.nvidia.com/blog/cities-physical-agentic-ai-applications/</link>
-      <guid isPermaLink="true">https://blogs.nvidia.com/blog/cities-physical-agentic-ai-applications/</guid>
-      <description>Cities generate enormous amounts of data from cameras, sensors and operational systems, but turning it into useful action — for planning, maintenance and public services — remains a challenge. Physical and agentic AI offer new ways to close</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
-      <category>Agent</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">NVIDIA</source>
-    </item>
-    <item>
-      <title>[LLM] Benchmarking Large Language Models on Heterogeneous Cognitive and Biomedical Knowledge Graphs: The Role of Graph Grounding in Multi-Hop Reasoning and Hallucination Mitigation</title>
-      <link>https://arxiv.org/abs/2611.08315v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.08315v1</guid>
-      <description>Large language models (LLMs) are increasingly used in biomedical and cognitive neuroscience, but their ability to reason reliably over heterogeneous knowledge graphs (KGs) remains unclear. We benchmark five LLMs (GPT-5.1, Gemini 2.0 Pro, Llama 3, Qwen, and BioGPT) across five KGs</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
-      <category>LLM</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
-    </item>
-    <item>
-      <title>[Vision] Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips</title>
-      <link>https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/</guid>
-      <description>Text &quot;Gemini Introducing Gemini Omni 1.2 Flash&quot; surroudned by images of a beehive, animals in conversation, a squid, and a woman walking down a street</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
-      <category>Vision</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">Google AI</source>
-    </item>
-    <item>
-      <title>[Infra] Paper page - SAE Interprets MoE: Sparse AutoEncoders Reveal That MoE Experts Exhibit Human-Interpretable Fine-Grained Specialization</title>
-      <link>https://arxiv.org/abs/2611.08089</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.08089</guid>
-      <description>HuggingFace Daily Papers에 큐레이션된 주목받는 논문.</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
-      <category>Infra</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">HF Daily</source>
     </item>
     <item>
       <title>[Tool] EAGLE-4 Technical Deepdive</title>
       <link>https://blog.fal.ai/eagle-4-technical-deepdive/</link>
       <guid isPermaLink="true">https://blog.fal.ai/eagle-4-technical-deepdive/</guid>
       <description>In collaboration with Fireworks and fal, we are releasing a technical analysis of EAGLE-4 alongside a public dataset for benchmarking speculative decoding on creative tasks. Why Speculative Decoding? LLMs generate text auto-regressively, pr</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
       <category>Tool</category>
       <source url="https://juns9990.github.io/vela/vela-prototype.html">fal</source>
     </item>
     <item>
-      <title>[Agent] ReproBridge: Building Reproducibility into ML Research Artifacts</title>
-      <link>https://arxiv.org/abs/2611.08452v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.08452v1</guid>
-      <description>Reproducing machine learning experiments requires reconstructing procedures from information scattered across papers, released code, and supporting artifacts. For coding agents, reproduction success can therefore depend on their ability to fill in missing details, rather than on </description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
+      <title>[Vision] Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/</guid>
+      <description>Text &quot;Gemini Introducing Gemini Omni 1.2 Flash&quot; surroudned by images of a beehive, animals in conversation, a squid, and a woman walking down a street</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
+      <category>Vision</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">Google AI</source>
+    </item>
+    <item>
+      <title>[LLM] Gemini Intelligence: New features, on more devices</title>
+      <link>https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/</link>
+      <guid isPermaLink="true">https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/</guid>
+      <description>A man speaks into a phone. Text on the screen reads &apos;Gemini Intelligence&apos;</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
+      <category>LLM</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">Google AI</source>
+    </item>
+    <item>
+      <title>[Agent] LiveGeo: Benchmarking Geographic Agents in Continuously Evolving Worlds</title>
+      <link>https://arxiv.org/abs/2611.17267v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.17267v1</guid>
+      <description>We introduce GeoWorld, a controllable and continuously evolving geographic environment platform for LLM agents, and LiveGeo, a benchmark for evaluating reliable decision-making in real-world geographic environments using GeoWorld. Unlike existing evaluations that largely reason a</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
       <category>Agent</category>
       <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
     </item>
     <item>
-      <title>[Featured] Introducing Playground: Create and play custom games</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/</guid>
-      <description>Overview of Playground</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
+      <title>[Safety] Theoretical Limits of Language Model Alignment</title>
+      <link>https://machinelearning.apple.com/research/theoretical-limits-alignment</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/theoretical-limits-alignment</guid>
+      <description>Language model (LM) alignment improves model outputs to reflect human preferences while preserving the capabilities of the base model. The most common alignment approaches are (i) reinforcement learning, which maximizes the expected reward </description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
+      <category>Safety</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">Apple ML</source>
+    </item>
+    <item>
+      <title>[Robotics] Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation</title>
+      <link>https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/</link>
+      <guid isPermaLink="true">https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/</guid>
+      <description>Simulation, which has long been the proving ground for robots learning to walk, roll and hop, is now helping researchers teach robots tasks that require a finer touch: aligning gears, connecting cables and assembling small components. The s</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
+      <category>Robotics</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">NVIDIA</source>
+    </item>
+    <item>
+      <title>[Infra] FLEX-LBP: Learning Local Binary Patterns with Exact Binary Inference for Texture Classification</title>
+      <link>https://arxiv.org/abs/2611.17302v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.17302v1</guid>
+      <description>Local Binary Patterns (LBP) remain among the most widely used texture descriptors, from industrial inspection to medical imaging. Yet their radius, sampling angles, color transform and thresholds are fixed by hand for each dataset. We present FLEX-LBP, which learns these paramete</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
+      <category>Infra</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
+    </item>
+    <item>
+      <title>[Tool] UAV-Flow++: A Unified Suite for Benchmarking and Learning Language-Guided UAV Flight</title>
+      <link>https://arxiv.org/abs/2611.17163v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.17163v1</guid>
+      <description>Language-guided UAV navigation has largely focused on long-horizon route planning, leaving short-range, object-relative flight maneuvers underexplored. To address this gap, we formulate Flying-on-a-Word (Flow), a task requiring a UAV to convert concise natural-language instructio</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
+      <category>Tool</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
+    </item>
+    <item>
+      <title>[Vision] We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.</title>
+      <link>https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/</link>
+      <guid isPermaLink="true">https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/</guid>
+      <description>Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
+      <category>Vision</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">Google AI</source>
+    </item>
+    <item>
+      <title>[LLM] Opening the datasets behind our AI weather models</title>
+      <link>https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/</guid>
+      <description>Foundational precipitation and geostationary satellite datasets to observe the planet clearly.</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
+      <category>LLM</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">DeepMind</source>
+    </item>
+    <item>
+      <title>[Featured] Gemini Decisions API: Fast, calibrated multimodal decisions</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/</guid>
+      <description>Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
       <category>Featured</category>
     </item>
     <item>
-      <title>[Featured] StepBack: Step-Level Error-Localized Resampling for Efficient Test-Time Reasonin</title>
-      <link>https://arxiv.org/abs/2611.08403v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.08403v1</guid>
-      <description>Self-consistency (SC) is a widely used decoding strategy for improving chain-of-thought reasoning, but it requires sampling many complete re</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
+      <title>[Featured] HEIR: Harness Egocentric Intent for Human-Robot Interactions</title>
+      <link>https://arxiv.org/abs/2611.17238v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.17238v1</guid>
+      <description>For robots to assist, serve, and collaborate with humans, they must not only interpret human requests conveyed through language and multimod</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
       <category>Featured</category>
     </item>
     <item>
-      <title>[Featured] The latest AI news we announced in October 2026</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/</guid>
-      <description>Animated carousel of images from AI posts in October</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
+      <title>[Featured] AgentSSL: Can MLE Agents Leverage Unlabeled Data?</title>
+      <link>https://arxiv.org/abs/2611.17323v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.17323v1</guid>
+      <description>Applying machine learning systems to new domains introduces bottlenecks in both labeled data acquisition and manual pipeline engineering. Wh</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
       <category>Featured</category>
     </item>
     <item>
-      <title>[Featured] Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents</title>
-      <link>https://machinelearning.apple.com/research/selection-structured-reasoning</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/selection-structured-reasoning</guid>
-      <description>Multimodal agents commonly generate freeform reasoning before each action. For small models, limited model capacity can result in lengthy re</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
+      <title>[Featured] H3 Max: Built with fal Inference and Training</title>
+      <link>https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/</link>
+      <guid isPermaLink="true">https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/</guid>
+      <description>H3 Max generates a 5-second video in under 3 seconds. In our human preference evaluations against twelve leading video models, it ranks firs</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
       <category>Featured</category>
     </item>
     <item>
-      <title>[Featured] Our newest AI Quest: Mapping the human brain</title>
-      <link>https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/</link>
-      <guid isPermaLink="true">https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/</guid>
-      <description>An illustration of a planet rotating to show various cartoon figures waving. At the top is the text &quot;AI Quests&quot;</description>
-      <pubDate>Mon, 09 Nov 2026 09:21:44 +0900</pubDate>
+      <title>[Featured] EAGLE-4 Technical Deepdive</title>
+      <link>https://blog.fal.ai/eagle-4-technical-deepdive/</link>
+      <guid isPermaLink="true">https://blog.fal.ai/eagle-4-technical-deepdive/</guid>
+      <description>In collaboration with Fireworks and fal, we are releasing a technical analysis of EAGLE-4 alongside a public dataset for benchmarking specul</description>
+      <pubDate>Mon, 16 Nov 2026 09:33:30 +0900</pubDate>
       <category>Featured</category>
     </item>
   </channel>

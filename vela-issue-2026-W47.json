@@ -1,0 +1,574 @@
+{
+  "version": "v0.23.0",
+  "meta": {
+    "issue_year": 2026,
+    "issue_week": 47,
+    "monday": "2026-11-16",
+    "next_monday": "2026-11-23",
+    "generated_at": "2026-11-16T09:31:24.850033+09:00"
+  },
+  "domains": [
+    {
+      "key": "Generative",
+      "label": "Generative AI",
+      "desc": "이미지·영상·음성 생성과 멀티모달"
+    },
+    {
+      "key": "Agentic",
+      "label": "Agents & Reasoning",
+      "desc": "자율 에이전트와 추론 능력"
+    },
+    {
+      "key": "Models",
+      "label": "Models & Infra",
+      "desc": "언어모델·학습·서빙 인프라"
+    },
+    {
+      "key": "Applied",
+      "label": "Applied & Safety",
+      "desc": "로보틱스·응용·정렬과 안전"
+    }
+  ],
+  "editorsNote": null,
+  "trends": null,
+  "numbers": {
+    "raw_collected": 136,
+    "academic_count": 30,
+    "industry_count": 15,
+    "fresh_this_week": 38,
+    "top_category": "Vision",
+    "top_score_title": "Agentic cheminformatics with G…",
+    "blog_sources": 57,
+    "news_sources": 15
+  },
+  "cover": {
+    "label": "Cover Story · Week 47",
+    "headline": "Let's build GPT · 처음부터 만드는 GPT",
+    "deck": "이번 주 Vela가 추천하는 깊이 있는 강의. Andrej Karpathy의 시그니처.",
+    "byline": [
+      "By ANDREJ KARPATHY",
+      "1:56:20",
+      "Curated"
+    ],
+    "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=1600&q=80",
+    "videoId": "kCc8FmEb1nY",
+    "credit": "Click image to play"
+  },
+  "thisMonth": [
+    {
+      "date": "NOV 03",
+      "category": "Vision",
+      "title": "Agentic cheminformatics with Google Antigravity",
+      "deck": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidif",
+      "why": "",
+      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=70",
+      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/"
+    },
+    {
+      "date": "NOV 10",
+      "category": "LLM",
+      "title": "Google Cloud launches Gemini for healthcare.",
+      "deck": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
+      "why": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_NWQpgus.max-1440x810.png",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/"
+    },
+    {
+      "date": "NOV 10",
+      "category": "Agent",
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at dep",
+      "deck": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+      "why": "",
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=70",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code/"
+    },
+    {
+      "date": "NOV 12",
+      "category": "Infra",
+      "title": "ArchSpace: Recording, Reviewing, and Referencing LLM Architecture Research",
+      "deck": "Model architecture shapes the scaling behavior, training efficiency, and inference cost of LLMs, making it a central focus of both industry ",
+      "why": "",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "url": "https://arxiv.org/abs/2611.17332v1"
+    },
+    {
+      "date": "NOV 12",
+      "category": "Audio",
+      "title": "XBot-Omni: An Omni-Modal Model for Embodied Understanding and Interaction",
+      "deck": "Embodied interaction requires an agent to integrate multimodal perception with verbal and nonverbal behaviors to effectively communicate its",
+      "why": "",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "url": "https://arxiv.org/abs/2611.17160v1"
+    },
+    {
+      "date": "NOV 09",
+      "category": "Vision",
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "deck": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "why": "",
+      "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&q=70",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+    }
+  ],
+  "featured": [
+    {
+      "label": "LLM",
+      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+      "deck": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
+      "why": "",
+      "byline": "GOOGLE AI · Google AI",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini__decisions__blog-header_2784x1566.width-1300.png",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+    },
+    {
+      "label": "Robotics",
+      "title": "HEIR: Harness Egocentric Intent for Human-Robot Interactions",
+      "deck": "For robots to assist, serve, and collaborate with humans, they must not only interpret human requests conveyed through language and multimod",
+      "why": "",
+      "byline": "ARXIV · Yichi Zhang et al.",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "url": "https://arxiv.org/abs/2611.17238v1"
+    },
+    {
+      "label": "Agent",
+      "title": "AgentSSL: Can MLE Agents Leverage Unlabeled Data?",
+      "deck": "Applying machine learning systems to new domains introduces bottlenecks in both labeled data acquisition and manual pipeline engineering. Wh",
+      "why": "",
+      "byline": "ARXIV · Ethan Lin et al.",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "url": "https://arxiv.org/abs/2611.17323v1"
+    },
+    {
+      "label": "Infra",
+      "title": "H3 Max: Built with fal Inference and Training",
+      "deck": "H3 Max generates a 5-second video in under 3 seconds. In our human preference evaluations against twelve leading video models, it ranks firs",
+      "why": "",
+      "byline": "FAL · fal",
+      "image": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/09/Luma---Template-04---Happy-Hour---Brown.png",
+      "url": "https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/"
+    },
+    {
+      "label": "Tool",
+      "title": "EAGLE-4 Technical Deepdive",
+      "deck": "In collaboration with Fireworks and fal, we are releasing a technical analysis of EAGLE-4 alongside a public dataset for benchmarking specul",
+      "why": "",
+      "byline": "FAL · fal",
+      "image": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/10/image--8--1.png",
+      "url": "https://blog.fal.ai/eagle-4-technical-deepdive/"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Let's build GPT — 처음부터 만드는 GPT",
+      "byline": "Andrej Karpathy",
+      "duration": "1:56:20",
+      "videoId": "kCc8FmEb1nY",
+      "source": "YouTube",
+      "thumb": "https://i.ytimg.com/vi/kCc8FmEb1nY/hqdefault.jpg"
+    },
+    {
+      "title": "[1시간] LLM 입문 강의",
+      "byline": "Andrej Karpathy",
+      "duration": "59:48",
+      "videoId": "zjkBMFhNj_g",
+      "source": "YouTube",
+      "thumb": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault.jpg"
+    },
+    {
+      "title": "But what is a GPT? — 트랜스포머 시각 입문",
+      "byline": "3Blue1Brown",
+      "duration": "27:14",
+      "videoId": "wjZofJX0v4M",
+      "source": "YouTube",
+      "thumb": "https://i.ytimg.com/vi/wjZofJX0v4M/hqdefault.jpg"
+    },
+    {
+      "title": "신경망의 본질 — Deep Learning Chapter 1",
+      "byline": "3Blue1Brown",
+      "duration": "18:40",
+      "videoId": "aircAruvnKk",
+      "source": "YouTube",
+      "thumb": "https://i.ytimg.com/vi/aircAruvnKk/hqdefault.jpg"
+    }
+  ],
+  "industry": [
+    {
+      "date": "NOV 12",
+      "source": "Hacker News",
+      "title": "Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino [video]",
+      "deck": "Hacker News 인기글. 321점 · 159개 댓글.",
+      "url": "https://www.youtube.com/watch?v=WPj3aQ-xxpI"
+    },
+    {
+      "date": "NOV 15",
+      "source": "Hacker News",
+      "title": "All AI-generated code should be Open Source",
+      "deck": "Hacker News 인기글. 1060점 · 579개 댓글.",
+      "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/"
+    },
+    {
+      "date": "NOV 06",
+      "source": "Ars Technica",
+      "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
+      "deck": "Company said a \"multifront cyberattack\" included AI agents and an on-path data snatch.",
+      "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/"
+    },
+    {
+      "date": "NOV 10",
+      "source": "Ars Technica",
+      "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
+      "deck": "Researcher finds 35,000 Grok Build apps wide open to anyone who looked for them.",
+      "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/"
+    },
+    {
+      "date": "NOV 14",
+      "source": "TechCrunch",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "deck": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    },
+    {
+      "date": "NOV 15",
+      "source": "Hacker News",
+      "title": "Understanding Positional Embeddings in Modern LLMs",
+      "deck": "Hacker News 인기글. 193점 · 26개 댓글.",
+      "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings"
+    },
+    {
+      "date": "NOV 15",
+      "source": "Hacker News",
+      "title": "'Birdbrain' Is a Misnomer. Crows Make Decisions Faster Than We Can",
+      "deck": "Hacker News 인기글. 154점 · 111개 댓글.",
+      "url": "https://www.nytimes.com/2026/11/15/science/birdbrain-crows-birds-research-decision.html"
+    },
+    {
+      "date": "NOV 15",
+      "source": "Hacker News",
+      "title": "Vulcan rocket fails during return-to-flight launch, 40 Amazon satellites lost",
+      "deck": "Hacker News 인기글. 95점 · 45개 댓글.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/ula-vulcan-centaur-return-to-flight-amazon-leo-internet-satellite-launch"
+    }
+  ],
+  "signals": [
+    {
+      "id": "dm-a4a8ae97",
+      "source": "blog",
+      "sourceLabel": "DeepMind",
+      "title": "Agentic cheminformatics with Google Antigravity",
+      "abstract": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+      "published": "2026-11-03",
+      "tags": [
+        "Vision"
+      ],
+      "authors": "DeepMind",
+      "thumb": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=70",
+      "score": 5,
+      "domain": "Generative"
+    },
+    {
+      "id": "googai-da8db646",
+      "source": "blog",
+      "sourceLabel": "Google AI",
+      "title": "Google Cloud launches Gemini for healthcare.",
+      "abstract": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
+      "published": "2026-11-10",
+      "tags": [
+        "LLM"
+      ],
+      "authors": "Google AI",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_NWQpgus.max-1440x810.png",
+      "score": 5,
+      "domain": "Models"
+    },
+    {
+      "id": "dm-dd875e3a",
+      "source": "blog",
+      "sourceLabel": "DeepMind",
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "abstract": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "published": "2026-11-10",
+      "tags": [
+        "Agent"
+      ],
+      "authors": "DeepMind",
+      "thumb": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=70",
+      "score": 5,
+      "domain": "Agentic"
+    },
+    {
+      "id": "arxiv-2611.17332",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "ArchSpace: Recording, Reviewing, and Referencing LLM Architecture Research",
+      "abstract": "Model architecture shapes the scaling behavior, training efficiency, and inference cost of LLMs, making it a central focus of both industry and academia. In industry, teams such as those behind DeepSeek, Qwen, and Kimi routinely introduce architectural innovations, yet public rep",
+      "url": "https://arxiv.org/abs/2611.17332v1",
+      "published": "2026-11-12",
+      "tags": [
+        "Infra"
+      ],
+      "authors": "Jie Wang et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 4,
+      "domain": "Models"
+    },
+    {
+      "id": "arxiv-2611.17160",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "XBot-Omni: An Omni-Modal Model for Embodied Understanding and Interaction",
+      "abstract": "Embodied interaction requires an agent to integrate multimodal perception with verbal and nonverbal behaviors to effectively communicate its intentions, including speech, body motion, and facial expressions. We present XBot-Omni, a Thinker--Talker--Actor architecture that extends",
+      "url": "https://arxiv.org/abs/2611.17160v1",
+      "published": "2026-11-12",
+      "tags": [
+        "Audio"
+      ],
+      "authors": "Kerui Gu et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 4,
+      "domain": "Generative"
+    },
+    {
+      "id": "dm-6c31d489",
+      "source": "blog",
+      "sourceLabel": "DeepMind",
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "abstract": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "published": "2026-11-09",
+      "tags": [
+        "Vision"
+      ],
+      "authors": "DeepMind",
+      "thumb": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&q=70",
+      "score": 5,
+      "domain": "Generative"
+    },
+    {
+      "id": "googai-3586fd5c",
+      "source": "blog",
+      "sourceLabel": "Google AI",
+      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+      "abstract": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+      "published": "2026-11-11",
+      "tags": [
+        "LLM"
+      ],
+      "authors": "Google AI",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini__decisions__blog-header_2784x1566.width-1300.png",
+      "score": 5,
+      "domain": "Models"
+    },
+    {
+      "id": "arxiv-2611.17238",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "HEIR: Harness Egocentric Intent for Human-Robot Interactions",
+      "abstract": "For robots to assist, serve, and collaborate with humans, they must not only interpret human requests conveyed through language and multimodal intentional cues, but also execute long-horizon tasks that interleave navigation and manipulation. In this paper, we introduce HEIR, a re",
+      "url": "https://arxiv.org/abs/2611.17238v1",
+      "published": "2026-11-12",
+      "tags": [
+        "Robotics"
+      ],
+      "authors": "Yichi Zhang et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 3,
+      "domain": "Applied"
+    },
+    {
+      "id": "arxiv-2611.17323",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "AgentSSL: Can MLE Agents Leverage Unlabeled Data?",
+      "abstract": "Applying machine learning systems to new domains introduces bottlenecks in both labeled data acquisition and manual pipeline engineering. While recent MLE agents show promise in automating pipeline design, they have been studied almost exclusively in fully supervised settings, le",
+      "url": "https://arxiv.org/abs/2611.17323v1",
+      "published": "2026-11-12",
+      "tags": [
+        "Agent"
+      ],
+      "authors": "Ethan Lin et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 4,
+      "domain": "Agentic"
+    },
+    {
+      "id": "fal-60a4e256",
+      "source": "blog",
+      "sourceLabel": "fal",
+      "title": "H3 Max: Built with fal Inference and Training",
+      "abstract": "H3 Max generates a 5-second video in under 3 seconds. In our human preference evaluations against twelve leading video models, it ranks first on quality, prompt understanding, and aesthetics. Independent benchmarks from Artificial Analysis ",
+      "url": "https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/",
+      "published": "2026-09-17",
+      "tags": [
+        "Infra"
+      ],
+      "authors": "fal",
+      "thumb": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/09/Luma---Template-04---Happy-Hour---Brown.png",
+      "score": 3,
+      "domain": "Models"
+    },
+    {
+      "id": "fal-86b3391f",
+      "source": "blog",
+      "sourceLabel": "fal",
+      "title": "EAGLE-4 Technical Deepdive",
+      "abstract": "In collaboration with Fireworks and fal, we are releasing a technical analysis of EAGLE-4 alongside a public dataset for benchmarking speculative decoding on creative tasks. Why Speculative Decoding? LLMs generate text auto-regressively, pr",
+      "url": "https://blog.fal.ai/eagle-4-technical-deepdive/",
+      "published": "2026-10-20",
+      "tags": [
+        "Tool"
+      ],
+      "authors": "fal",
+      "thumb": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/10/image--8--1.png",
+      "score": 3,
+      "domain": "Models"
+    },
+    {
+      "id": "googai-4eabb5f2",
+      "source": "blog",
+      "sourceLabel": "Google AI",
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "abstract": "Text \"Gemini Introducing Gemini Omni 1.2 Flash\" surroudned by images of a beehive, animals in conversation, a squid, and a woman walking down a street",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+      "published": "2026-11-05",
+      "tags": [
+        "Vision"
+      ],
+      "authors": "Google AI",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-omni-1.2_FZLql41.width-1300.png",
+      "score": 4,
+      "domain": "Generative"
+    },
+    {
+      "id": "googai-8477a815",
+      "source": "blog",
+      "sourceLabel": "Google AI",
+      "title": "Gemini Intelligence: New features, on more devices",
+      "abstract": "A man speaks into a phone. Text on the screen reads 'Gemini Intelligence'",
+      "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
+      "published": "2026-11-10",
+      "tags": [
+        "LLM"
+      ],
+      "authors": "Google AI",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Intelligence_Signature27_Hero_2784x156.width-1300.jpg",
+      "score": 4,
+      "domain": "Models"
+    },
+    {
+      "id": "arxiv-2611.17267",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "LiveGeo: Benchmarking Geographic Agents in Continuously Evolving Worlds",
+      "abstract": "We introduce GeoWorld, a controllable and continuously evolving geographic environment platform for LLM agents, and LiveGeo, a benchmark for evaluating reliable decision-making in real-world geographic environments using GeoWorld. Unlike existing evaluations that largely reason a",
+      "url": "https://arxiv.org/abs/2611.17267v1",
+      "published": "2026-11-12",
+      "tags": [
+        "Agent"
+      ],
+      "authors": "Pengcheng Zhou et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 4,
+      "domain": "Agentic"
+    },
+    {
+      "id": "apple-0ec0016f",
+      "source": "blog",
+      "sourceLabel": "Apple ML",
+      "title": "Theoretical Limits of Language Model Alignment",
+      "abstract": "Language model (LM) alignment improves model outputs to reflect human preferences while preserving the capabilities of the base model. The most common alignment approaches are (i) reinforcement learning, which maximizes the expected reward ",
+      "url": "https://machinelearning.apple.com/research/theoretical-limits-alignment",
+      "published": "2026-11-12",
+      "tags": [
+        "Safety"
+      ],
+      "authors": "Apple ML",
+      "thumb": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+      "score": 2,
+      "domain": "Applied"
+    },
+    {
+      "id": "nvid-ff4528f9",
+      "source": "blog",
+      "sourceLabel": "NVIDIA",
+      "title": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation",
+      "abstract": "Simulation, which has long been the proving ground for robots learning to walk, roll and hop, is now helping researchers teach robots tasks that require a finer touch: aligning gears, connecting cables and assembling small components. The s",
+      "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
+      "published": "2026-11-09",
+      "tags": [
+        "Robotics"
+      ],
+      "authors": "NVIDIA",
+      "thumb": "https://blogs.nvidia.com/wp-content/uploads/2026/11/corl-corp-blog-promo-pack-1920x1080-1-1680x945.png",
+      "score": 2,
+      "domain": "Applied"
+    },
+    {
+      "id": "arxiv-2611.17302",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "FLEX-LBP: Learning Local Binary Patterns with Exact Binary Inference for Texture Classification",
+      "abstract": "Local Binary Patterns (LBP) remain among the most widely used texture descriptors, from industrial inspection to medical imaging. Yet their radius, sampling angles, color transform and thresholds are fixed by hand for each dataset. We present FLEX-LBP, which learns these paramete",
+      "url": "https://arxiv.org/abs/2611.17302v1",
+      "published": "2026-11-12",
+      "tags": [
+        "Infra"
+      ],
+      "authors": "Mohamed Alimoussa et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 3,
+      "domain": "Generative"
+    },
+    {
+      "id": "arxiv-2611.17163",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "UAV-Flow++: A Unified Suite for Benchmarking and Learning Language-Guided UAV Flight",
+      "abstract": "Language-guided UAV navigation has largely focused on long-horizon route planning, leaving short-range, object-relative flight maneuvers underexplored. To address this gap, we formulate Flying-on-a-Word (Flow), a task requiring a UAV to convert concise natural-language instructio",
+      "url": "https://arxiv.org/abs/2611.17163v1",
+      "published": "2026-11-12",
+      "tags": [
+        "Tool"
+      ],
+      "authors": "Donglin Yang et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 3,
+      "domain": "Models"
+    },
+    {
+      "id": "googai-0b514ad9",
+      "source": "blog",
+      "sourceLabel": "Google AI",
+      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+      "abstract": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+      "published": "2026-11-10",
+      "tags": [
+        "Vision"
+      ],
+      "authors": "Google AI",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Adobe_snippet_hero.max-1440x810.png",
+      "score": 4,
+      "domain": "Generative"
+    },
+    {
+      "id": "dm-ddcdbef6",
+      "source": "blog",
+      "sourceLabel": "DeepMind",
+      "title": "Opening the datasets behind our AI weather models",
+      "abstract": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "published": "2026-11-10",
+      "tags": [
+        "LLM"
+      ],
+      "authors": "DeepMind",
+      "thumb": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=600&q=70",
+      "score": 4,
+      "domain": "Models"
+    }
+  ]
+}
