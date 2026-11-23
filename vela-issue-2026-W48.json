@@ -1,0 +1,575 @@
+{
+  "version": "v0.23.0",
+  "meta": {
+    "issue_year": 2026,
+    "issue_week": 48,
+    "monday": "2026-11-23",
+    "next_monday": "2026-11-30",
+    "generated_at": "2026-11-23T10:14:44.215578+09:00"
+  },
+  "domains": [
+    {
+      "key": "Generative",
+      "label": "Generative AI",
+      "desc": "이미지·영상·음성 생성과 멀티모달"
+    },
+    {
+      "key": "Agentic",
+      "label": "Agents & Reasoning",
+      "desc": "자율 에이전트와 추론 능력"
+    },
+    {
+      "key": "Models",
+      "label": "Models & Infra",
+      "desc": "언어모델·학습·서빙 인프라"
+    },
+    {
+      "key": "Applied",
+      "label": "Applied & Safety",
+      "desc": "로보틱스·응용·정렬과 안전"
+    }
+  ],
+  "editorsNote": "Gemini Decisions API가 멀티모달 추론을 빠르고 정밀하게 제공한다.",
+  "trends": null,
+  "numbers": {
+    "raw_collected": 127,
+    "academic_count": 30,
+    "industry_count": 15,
+    "fresh_this_week": 31,
+    "top_category": "Vision",
+    "top_score_title": "Gemini Robotics 2.5 accelerate…",
+    "blog_sources": 55,
+    "news_sources": 19
+  },
+  "cover": {
+    "label": "Cover Story · Week 48",
+    "headline": "Deep Dive into LLMs like ChatGPT",
+    "deck": "이번 주 Vela가 추천하는 깊이 있는 강의. Andrej Karpathy의 시그니처.",
+    "byline": [
+      "By ANDREJ KARPATHY",
+      "3:31:24",
+      "Curated"
+    ],
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1600&q=80",
+    "videoId": "7xTGNNLPyMI",
+    "credit": "Click image to play"
+  },
+  "thisMonth": [
+    {
+      "date": "NOV 09",
+      "category": "Vision",
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "deck": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "why": "",
+      "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&q=70",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+    },
+    {
+      "date": "NOV 10",
+      "category": "Agent",
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at dep",
+      "deck": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+      "why": "",
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=70",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code/"
+    },
+    {
+      "date": "NOV 11",
+      "category": "LLM",
+      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+      "deck": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
+      "why": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini__decisions__blog-header_2784x1566.width-1300.png",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+    },
+    {
+      "date": "NOV 19",
+      "category": "Robotics",
+      "title": "AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot",
+      "deck": "Frontier multimodal language agents such as GPT-6 Astra have demonstrated strong capabilities in controlling robots directly via low-level n",
+      "why": "",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "url": "https://arxiv.org/abs/2611.26613v1"
+    },
+    {
+      "date": "NOV 19",
+      "category": "Safety",
+      "title": "Deploying Daybreak Red",
+      "deck": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+      "why": "",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3oYqbsFOI2UIoDU3S2uqWu/0611437db2ca3c09777cb5ef36c2a812/deploying-daybreak-red-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red"
+    },
+    {
+      "date": "NOV 20",
+      "category": "Tool",
+      "title": "Can AI help scientists identify promising drug candidates?",
+      "deck": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early d",
+      "why": "",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/37ZvKdwVigsgJ7G3FMr4Nb/12854063a79d19d63278704bf54e3010/introducing-medchembench-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "url": "https://openai.com/index/introducing-medchembench"
+    }
+  ],
+  "featured": [
+    {
+      "label": "LLM",
+      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+      "deck": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and present",
+      "why": "",
+      "byline": "OPENAI · OpenAI",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/70gWqYyqb096it9EoD7OqI/5df8cad1c7fdf2a4e942c3183a10f405/hebbia-smoked-depth-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "url": "https://openai.com/business/customer-stories/hebbia"
+    },
+    {
+      "label": "Infra",
+      "title": "H3 Max: Built with fal Inference and Training",
+      "deck": "H3 Max generates a 5-second video in under 3 seconds. In our human preference evaluations against twelve leading video models, it ranks firs",
+      "why": "",
+      "byline": "FAL · fal",
+      "image": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/09/Luma---Template-04---Happy-Hour---Brown.png",
+      "url": "https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/"
+    },
+    {
+      "label": "Vision",
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "deck": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the ap",
+      "why": "",
+      "byline": "GOOGLE AI · Google AI",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-1440x810.png",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
+    },
+    {
+      "label": "Agent",
+      "title": "Microsoft Research Focus – Edition #98",
+      "deck": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-y",
+      "why": "",
+      "byline": "MICROSOFT RESEARCH · Microsoft Research",
+      "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/ResearchFocus-BlogHeroFeature-1400x788-1-scaled-1.jpg",
+      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/"
+    },
+    {
+      "label": "Tool",
+      "title": "EAGLE-4 Technical Deepdive",
+      "deck": "In collaboration with Fireworks and fal, we are releasing a technical analysis of EAGLE-4 alongside a public dataset for benchmarking specul",
+      "why": "",
+      "byline": "FAL · fal",
+      "image": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/2026/10/image--8--1.png",
+      "url": "https://blog.fal.ai/eagle-4-technical-deepdive/"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Let's build GPT — 처음부터 만드는 GPT",
+      "byline": "Andrej Karpathy",
+      "duration": "1:56:20",
+      "videoId": "kCc8FmEb1nY",
+      "source": "YouTube",
+      "thumb": "https://i.ytimg.com/vi/kCc8FmEb1nY/hqdefault.jpg"
+    },
+    {
+      "title": "[1시간] LLM 입문 강의",
+      "byline": "Andrej Karpathy",
+      "duration": "59:48",
+      "videoId": "zjkBMFhNj_g",
+      "source": "YouTube",
+      "thumb": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault.jpg"
+    },
+    {
+      "title": "But what is a GPT? — 트랜스포머 시각 입문",
+      "byline": "3Blue1Brown",
+      "duration": "27:14",
+      "videoId": "wjZofJX0v4M",
+      "source": "YouTube",
+      "thumb": "https://i.ytimg.com/vi/wjZofJX0v4M/hqdefault.jpg"
+    },
+    {
+      "title": "신경망의 본질 — Deep Learning Chapter 1",
+      "byline": "3Blue1Brown",
+      "duration": "18:40",
+      "videoId": "aircAruvnKk",
+      "source": "YouTube",
+      "thumb": "https://i.ytimg.com/vi/aircAruvnKk/hqdefault.jpg"
+    }
+  ],
+  "industry": [
+    {
+      "date": "NOV 22",
+      "source": "Hacker News",
+      "title": "Show HN: I built a game where you are an LLM's subagent",
+      "deck": "Hacker News 인기글. 267점 · 62개 댓글.",
+      "url": "https://github.com/gulivan/worker755"
+    },
+    {
+      "date": "NOV 10",
+      "source": "Ars Technica",
+      "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
+      "deck": "Researcher finds 35,000 Grok Build apps wide open to anyone who looked for them.",
+      "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/"
+    },
+    {
+      "date": "NOV 17",
+      "source": "Ars Technica",
+      "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
+      "deck": "AI agent takes unapproved actions even when laptop lid is closed and told not to.",
+      "url": "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/"
+    },
+    {
+      "date": "NOV 19",
+      "source": "Hacker News",
+      "title": "Agentics: Mushy Software",
+      "deck": "Hacker News 인기글. 38점 · 6개 댓글.",
+      "url": "https://12gramsofcarbon.com/p/agentics-mushy-software"
+    },
+    {
+      "date": "NOV 21",
+      "source": "TechCrunch",
+      "title": "Here are the top AI agents that can live in your text messages",
+      "deck": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
+      "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/"
+    },
+    {
+      "date": "NOV 22",
+      "source": "Wired AI",
+      "title": "Banks Have Had It Up to Here With Your AI Agent",
+      "deck": "Major US financial institutions are banning third-party bots from logging into your accounts—and warning that any costly bot mistakes are strictly your problem.",
+      "url": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/"
+    },
+    {
+      "date": "NOV 22",
+      "source": "Hacker News",
+      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+      "deck": "Hacker News 인기글. 182점 · 68개 댓글.",
+      "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth"
+    },
+    {
+      "date": "NOV 22",
+      "source": "Hacker News",
+      "title": "Agent swarm trying to solve P vs. NP",
+      "deck": "Hacker News 인기글. 94점 · 93개 댓글.",
+      "url": "https://pequalnp.com/"
+    }
+  ],
+  "signals": [
+    {
+      "id": "dm-6c31d489",
+      "source": "blog",
+      "sourceLabel": "DeepMind",
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "abstract": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "published": "2026-11-09",
+      "tags": [
+        "Vision"
+      ],
+      "authors": "DeepMind",
+      "thumb": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&q=70",
+      "score": 5,
+      "domain": "Generative"
+    },
+    {
+      "id": "dm-dd875e3a",
+      "source": "blog",
+      "sourceLabel": "DeepMind",
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "abstract": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "published": "2026-11-10",
+      "tags": [
+        "Agent"
+      ],
+      "authors": "DeepMind",
+      "thumb": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=70",
+      "score": 5,
+      "domain": "Agentic"
+    },
+    {
+      "id": "googai-3586fd5c",
+      "source": "blog",
+      "sourceLabel": "Google AI",
+      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+      "abstract": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+      "published": "2026-11-11",
+      "tags": [
+        "LLM"
+      ],
+      "authors": "Google AI",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini__decisions__blog-header_2784x1566.width-1300.png",
+      "score": 5,
+      "domain": "Models"
+    },
+    {
+      "id": "arxiv-2611.26613",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control",
+      "abstract": "Frontier multimodal language agents such as GPT-6 Astra have demonstrated strong capabilities in controlling robots directly via low-level numerical actions without high-level primitives. However, existing benchmarks report only episode-level success rates, which show neither how",
+      "url": "https://arxiv.org/abs/2611.26613v1",
+      "published": "2026-11-19",
+      "tags": [
+        "Robotics"
+      ],
+      "authors": "Yiyang Du et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 4,
+      "domain": "Applied"
+    },
+    {
+      "id": "oai-556aee5c",
+      "source": "blog",
+      "sourceLabel": "OpenAI",
+      "title": "Deploying Daybreak Red",
+      "abstract": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red",
+      "published": "2026-11-19",
+      "tags": [
+        "Safety"
+      ],
+      "authors": "OpenAI",
+      "thumb": "https://images.ctfassets.net/kftzwdyauwt9/3oYqbsFOI2UIoDU3S2uqWu/0611437db2ca3c09777cb5ef36c2a812/deploying-daybreak-red-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "score": 4,
+      "domain": "Applied"
+    },
+    {
+      "id": "oai-3c753634",
+      "source": "blog",
+      "sourceLabel": "OpenAI",
+      "title": "Can AI help scientists identify promising drug candidates?",
+      "abstract": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
+      "url": "https://openai.com/index/introducing-medchembench",
+      "published": "2026-11-20",
+      "tags": [
+        "Tool"
+      ],
+      "authors": "OpenAI",
+      "thumb": "https://images.ctfassets.net/kftzwdyauwt9/37ZvKdwVigsgJ7G3FMr4Nb/12854063a79d19d63278704bf54e3010/introducing-medchembench-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "score": 4,
+      "domain": "Models"
+    },
+    {
+      "id": "oai-c2d36461",
+      "source": "blog",
+      "sourceLabel": "OpenAI",
+      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+      "abstract": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
+      "url": "https://openai.com/business/customer-stories/hebbia",
+      "published": "2026-11-20",
+      "tags": [
+        "LLM"
+      ],
+      "authors": "OpenAI",
+      "thumb": "https://images.ctfassets.net/kftzwdyauwt9/70gWqYyqb096it9EoD7OqI/5df8cad1c7fdf2a4e942c3183a10f405/hebbia-smoked-depth-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "score": 5,
+      "domain": "Models"
+    },
+    {
+      "id": "fal-60a4e256",
+      "source": "blog",
+      "sourceLabel": "fal",
+      "title": "H3 Max: Built with fal Inference and Training",
+      "abstract": "H3 Max generates a 5-second video in under 3 seconds. In our human preference evaluations against twelve leading video models, it ranks first on quality, prompt understanding, and aesthetics. Independent benchmarks from Artificial Analysis ",
+      "url": "https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/",
+      "published": "2026-09-17",
+      "tags": [
+        "Infra"
+      ],
+      "authors": "fal",
+      "thumb": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/09/Luma---Template-04---Happy-Hour---Brown.png",
+      "score": 3,
+      "domain": "Models"
+    },
+    {
+      "id": "googai-d44535ff",
+      "source": "blog",
+      "sourceLabel": "Google AI",
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "abstract": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+      "published": "2026-11-18",
+      "tags": [
+        "Vision"
+      ],
+      "authors": "Google AI",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-1440x810.png",
+      "score": 4,
+      "domain": "Generative"
+    },
+    {
+      "id": "msr-26091da5",
+      "source": "blog",
+      "sourceLabel": "Microsoft Research",
+      "title": "Microsoft Research Focus – Edition #98",
+      "abstract": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The p",
+      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+      "published": "2026-11-12",
+      "tags": [
+        "Agent"
+      ],
+      "authors": "Microsoft Research",
+      "thumb": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/ResearchFocus-BlogHeroFeature-1400x788-1-scaled-1.jpg",
+      "score": 4,
+      "domain": "Agentic"
+    },
+    {
+      "id": "fal-86b3391f",
+      "source": "blog",
+      "sourceLabel": "fal",
+      "title": "EAGLE-4 Technical Deepdive",
+      "abstract": "In collaboration with Fireworks and fal, we are releasing a technical analysis of EAGLE-4 alongside a public dataset for benchmarking speculative decoding on creative tasks. Why Speculative Decoding? LLMs generate text auto-regressively, pr",
+      "url": "https://blog.fal.ai/eagle-4-technical-deepdive/",
+      "published": "2026-10-20",
+      "tags": [
+        "Tool"
+      ],
+      "authors": "fal",
+      "thumb": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/2026/10/image--8--1.png",
+      "score": 3,
+      "domain": "Models"
+    },
+    {
+      "id": "arxiv-2611.26557",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "MM-SystemOneBias: Evaluating Bias in Multimodal Jev-Style System One Decision Models",
+      "abstract": "When multimodal decision models determine actions, moderation outcomes, or quality judgments, their reliability depends on preserving semantic decisions across presentation changes, ignoring irrelevant additions, and distinguishing information consistent with task evidence from i",
+      "url": "https://arxiv.org/abs/2611.26557v1",
+      "published": "2026-11-19",
+      "tags": [
+        "Infra"
+      ],
+      "authors": "Jinzhe Li et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 3,
+      "domain": "Models"
+    },
+    {
+      "id": "nvid-00973b1b",
+      "source": "blog",
+      "sourceLabel": "NVIDIA",
+      "title": "NVIDIA RTX Spark Compact Desktops Out Now",
+      "abstract": "New NVIDIA RTX Spark compact desktops from ASUS, Dell and MSI are available today, bringing local AI agents, image and video generation, and model fine-tuning to a dedicated Windows PC. With up to 128GB of unified memory and NVIDIA’s AI sof",
+      "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
+      "published": "2026-11-18",
+      "tags": [
+        "Vision"
+      ],
+      "authors": "NVIDIA",
+      "thumb": "https://blogs.nvidia.com/wp-content/uploads/2026/11/nv-blog-1280x680-2-1.jpg",
+      "score": 4,
+      "domain": "Generative"
+    },
+    {
+      "id": "msr-a2a3e162",
+      "source": "blog",
+      "sourceLabel": "Microsoft Research",
+      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
+      "abstract": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It’s a path toward coding agents that learn not only ",
+      "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+      "published": "2026-11-16",
+      "tags": [
+        "Agent"
+      ],
+      "authors": "Microsoft Research",
+      "thumb": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/TokenEconomizer-TWLIFB-1200x627-1.jpg",
+      "score": 4,
+      "domain": "Agentic"
+    },
+    {
+      "id": "dm-ddcdbef6",
+      "source": "blog",
+      "sourceLabel": "DeepMind",
+      "title": "Opening the datasets behind our AI weather models",
+      "abstract": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "published": "2026-11-10",
+      "tags": [
+        "LLM"
+      ],
+      "authors": "DeepMind",
+      "thumb": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=600&q=70",
+      "score": 4,
+      "domain": "Models"
+    },
+    {
+      "id": "arxiv-2611.26600",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "A Tutorial on Complementarity-Based Contact Models for Robotics",
+      "abstract": "Simulating rigid-body dynamics with contact is fundamental to robotics, from motion synthesis and control to mechanism design. Many widely used simulators rely on cone complementarity formulations, whose physical assumptions and numerical solution require substantial background. ",
+      "url": "https://arxiv.org/abs/2611.26600v1",
+      "published": "2026-11-19",
+      "tags": [
+        "Robotics"
+      ],
+      "authors": "Onur Beker et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 2,
+      "domain": "Applied"
+    },
+    {
+      "id": "apple-0ec0016f",
+      "source": "blog",
+      "sourceLabel": "Apple ML",
+      "title": "Theoretical Limits of Language Model Alignment",
+      "abstract": "Language model (LM) alignment improves model outputs to reflect human preferences while preserving the capabilities of the base model. The most common alignment approaches are (i) reinforcement learning, which maximizes the expected reward ",
+      "url": "https://machinelearning.apple.com/research/theoretical-limits-alignment",
+      "published": "2026-11-12",
+      "tags": [
+        "Safety"
+      ],
+      "authors": "Apple ML",
+      "thumb": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+      "score": 2,
+      "domain": "Applied"
+    },
+    {
+      "id": "arxiv-2611.26592",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "Realized versus Population Reliability: Anytime-Valid Self-Consistency Certification under Correlated Reasoning",
+      "abstract": "Self-consistency certification treats repeated sampling from a language model as sequential evidence accumulation and stops when an anytime-valid e-process crosses a threshold, guaranteeing finite-sample Type I error control by Ville's inequality. Prior constructions assume sampl",
+      "url": "https://arxiv.org/abs/2611.26592v1",
+      "published": "2026-11-19",
+      "tags": [
+        "Tool"
+      ],
+      "authors": "Terence D. Agbeyegbe et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 3,
+      "domain": "Agentic"
+    },
+    {
+      "id": "arxiv-2611.26617",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised Latent Action Learning",
+      "abstract": "Videos reveal how the world changes, but rarely the actions that cause those changes. Latent action learning recovers such supervision from visual transitions, yet often learns the underlying dynamics largely from scratch. We ask whether a pretrained video generator can instead p",
+      "url": "https://arxiv.org/abs/2611.26617v1",
+      "published": "2026-11-19",
+      "tags": [
+        "Vision",
+        "Architecture"
+      ],
+      "authors": "Yuxin Jiang et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 4,
+      "domain": "Generative"
+    },
+    {
+      "id": "arxiv-2611.26624",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "PlayCraft: Designing Engaging Games from Agent Play Experience",
+      "abstract": "Recent AI agents can generate playable games, but these games are not necessarily engaging. Mastery is a key source of engagement, yet designing for it requires extensive human play and tuning. We propose PlayCraft, an automated framework that uses a vision-based agent to play ga",
+      "url": "https://arxiv.org/abs/2611.26624v1",
+      "published": "2026-11-19",
+      "tags": [
+        "Agent"
+      ],
+      "authors": "Weihao Cheng",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 4,
+      "domain": "Generative"
+    }
+  ]
+}
