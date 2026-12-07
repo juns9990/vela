@@ -6,236 +6,236 @@
     <atom:link href="https://juns9990.github.io/vela/vela-rss.xml" rel="self" type="application/rss+xml" />
     <description>매주 월요일 자동 발행되는 AI 매거진. 파편을 매거진으로, 신호를 항해로.</description>
     <language>ko</language>
-    <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 11:22:23 +0900</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:12:45 +0900</lastBuildDate>
     <generator>Vela Weekly Collector</generator>
     <ttl>10080</ttl>
     <item>
-      <title>[Cover] Attention in transformers, visually explained</title>
+      <title>[Cover] How might LLMs store facts · MLP 해부</title>
       <link>https://juns9990.github.io/vela/vela-prototype.html</link>
-      <guid isPermaLink="false">vela-cover-2026-W49</guid>
+      <guid isPermaLink="false">vela-cover-2026-W50</guid>
       <description>이번 주 Vela가 추천하는 깊이 있는 강의. 3Blue1Brown의 시그니처.</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
       <category>Cover Story</category>
     </item>
     <item>
-      <title>[Agent] Introducing AlphaProof Code: a breakthrough in verifying complex software at depth</title>
-      <link>https://deepmind.google/blog/introducing-alphaproof-code/</link>
-      <guid isPermaLink="true">https://deepmind.google/blog/introducing-alphaproof-code/</guid>
-      <description>AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
-      <category>Agent</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">DeepMind</source>
-    </item>
-    <item>
-      <title>[LLM] AlphaGenome 2: Deciphering how cells read DNA to better understand disease</title>
-      <link>https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/</link>
-      <guid isPermaLink="true">https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/</guid>
-      <description>Predicting how DNA sequences and their variations impact specific human cell types and disease.</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
+      <title>[LLM] The demand for frontier intelligence</title>
+      <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
+      <guid isPermaLink="true">https://openai.com/index/the-demand-for-frontier-intelligence</guid>
+      <description>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
       <category>LLM</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">DeepMind</source>
-    </item>
-    <item>
-      <title>[Vision] The Gemini app is now available on lower-memory Android devices.</title>
-      <link>https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/</guid>
-      <description>The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
-      <category>Vision</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">Google AI</source>
-    </item>
-    <item>
-      <title>[Tool] Connected intelligence for in-house legal</title>
-      <link>https://openai.com/business/learn/connected-intelligence-for-in-house-legal</link>
-      <guid isPermaLink="true">https://openai.com/business/learn/connected-intelligence-for-in-house-legal</guid>
-      <description>Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
-      <category>Tool</category>
       <source url="https://juns9990.github.io/vela/vela-prototype.html">OpenAI</source>
-    </item>
-    <item>
-      <title>[Audio] $μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents</title>
-      <link>https://arxiv.org/abs/2611.34920v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.34920v1</guid>
-      <description>Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce $μ$-Bench, a benchmark for joint</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
-      <category>Audio</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
-    </item>
-    <item>
-      <title>[Infra] H3 Max: Built with fal Inference and Training</title>
-      <link>https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/</link>
-      <guid isPermaLink="true">https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/</guid>
-      <description>H3 Max generates a 5-second video in under 3 seconds. In our human preference evaluations against twelve leading video models, it ranks first on quality, prompt understanding, and aesthetics. Independent benchmarks from Artificial Analysis </description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
-      <category>Infra</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">fal</source>
-    </item>
-    <item>
-      <title>[Robotics] One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics</title>
-      <link>https://arxiv.org/abs/2611.34925v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.34925v1</guid>
-      <description>Simulation is essential for marine robotics, yet existing platforms often trade off between visually realistic worlds, high-throughput experimentation, and ocean-condition realism grounded in real data. We present OneOcean, a data-grounded simulation suite and benchmark built aro</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
-      <category>Robotics</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
     </item>
     <item>
       <title>[Agent] Microsoft Research Focus – Edition #98</title>
       <link>https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/</link>
       <guid isPermaLink="true">https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/</guid>
       <description>What&apos;s new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The p</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
       <category>Agent</category>
       <source url="https://juns9990.github.io/vela/vela-prototype.html">Microsoft Research</source>
     </item>
     <item>
-      <title>[LLM] Google Search gets a major upgrade with Gemini 4 Hydrogen</title>
-      <link>https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/</link>
-      <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/</guid>
-      <description>Rotating carousel of cards with text &quot;Gemini 4 Hydrogen&quot; &quot;Now in Google Search&quot; and examples from the Google Search UI</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
-      <category>LLM</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">Google AI</source>
-    </item>
-    <item>
-      <title>[Vision] NVIDIA RTX Spark Compact Desktops Out Now</title>
-      <link>https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/</link>
-      <guid isPermaLink="true">https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/</guid>
-      <description>New NVIDIA RTX Spark compact desktops from ASUS, Dell and MSI are available today, bringing local AI agents, image and video generation, and model fine-tuning to a dedicated Windows PC. With up to 128GB of unified memory and NVIDIA’s AI sof</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
+      <title>[Vision] From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity</title>
+      <link>https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/</guid>
+      <description>Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
       <category>Vision</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">NVIDIA</source>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">DeepMind</source>
     </item>
     <item>
-      <title>[Tool] GPT-6 models demonstrate intrinsic protein-design capabilities</title>
-      <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</link>
-      <guid isPermaLink="true">https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</guid>
-      <description>GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
+      <title>[Tool] How Leave a Nest’s CIO caught an outdated slide with his dot</title>
+      <link>https://openai.com/business/customer-stories/leave-a-nest</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/leave-a-nest</guid>
+      <description>The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
       <category>Tool</category>
       <source url="https://juns9990.github.io/vela/vela-prototype.html">OpenAI</source>
     </item>
     <item>
-      <title>[Safety] Theoretical Limits of Language Model Alignment</title>
-      <link>https://machinelearning.apple.com/research/theoretical-limits-alignment</link>
-      <guid isPermaLink="true">https://machinelearning.apple.com/research/theoretical-limits-alignment</guid>
-      <description>Language model (LM) alignment improves model outputs to reflect human preferences while preserving the capabilities of the base model. The most common alignment approaches are (i) reinforcement learning, which maximizes the expected reward </description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
+      <title>[Audio] DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark</title>
+      <link>https://arxiv.org/abs/2612.06184v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06184v1</guid>
+      <description>Objective. Imagined-speech brain-computer interfaces are evaluated almost entirely on Indo-European languages and on corpora recorded in a single session. We release DarijaEEG, to our knowledge the first EEG corpus of imagined and articulated speech in Moroccan Darija, together w</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
+      <category>Audio</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
+    </item>
+    <item>
+      <title>[Safety] How we measure alignment</title>
+      <link>https://openai.com/index/how-we-measure-alignment</link>
+      <guid isPermaLink="true">https://openai.com/index/how-we-measure-alignment</guid>
+      <description>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
       <category>Safety</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">Apple ML</source>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">OpenAI</source>
+    </item>
+    <item>
+      <title>[Robotics] Paper page - Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents</title>
+      <link>https://arxiv.org/abs/2611.34778</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.34778</guid>
+      <description>HuggingFace Daily Papers에 큐레이션된 주목받는 논문.</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
+      <category>Robotics</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">HF Daily</source>
+    </item>
+    <item>
+      <title>[Infra] H3 Max: Built with fal Inference and Training</title>
+      <link>https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/</link>
+      <guid isPermaLink="true">https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/</guid>
+      <description>H3 Max generates a 5-second video in under 3 seconds. In our human preference evaluations against twelve leading video models, it ranks first on quality, prompt understanding, and aesthetics. Independent benchmarks from Artificial Analysis </description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
+      <category>Infra</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">fal</source>
+    </item>
+    <item>
+      <title>[LLM] Introducing Tool Retrieval in the Gemini API</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/</guid>
+      <description>Gemini spark on a space background</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
+      <category>LLM</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">Google AI</source>
     </item>
     <item>
       <title>[Agent] TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient</title>
       <link>https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/</link>
       <guid isPermaLink="true">https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/</guid>
       <description>AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It’s a path toward coding agents that learn not only </description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
       <category>Agent</category>
       <source url="https://juns9990.github.io/vela/vela-prototype.html">Microsoft Research</source>
     </item>
     <item>
-      <title>[LLM] Put Gemini to work for you</title>
-      <link>https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/</guid>
-      <description>A user interface displaying the prompt &quot;What can I get done for you?&quot; above an input box containing placeholder text &quot;Describe a task&quot;.</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
-      <category>LLM</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">Google AI</source>
-    </item>
-    <item>
-      <title>[Vision] Walter Isaacson on curiosity and creativity in the AI age.</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/</guid>
-      <description>Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
+      <title>[Vision] How agents are reshaping software engineering</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</guid>
+      <description>Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
       <category>Vision</category>
       <source url="https://juns9990.github.io/vela/vela-prototype.html">Google AI</source>
     </item>
     <item>
-      <title>[Audio] Paper page - BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models</title>
-      <link>https://arxiv.org/abs/2611.30723</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.30723</guid>
-      <description>HuggingFace Daily Papers에 큐레이션된 주목받는 논문.</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
+      <title>[Tool] Intuit and OpenAI build NightFalcon to secure complex workflows</title>
+      <link>https://openai.com/business/customer-stories/intuit</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/intuit</guid>
+      <description>NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
+      <category>Tool</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">OpenAI</source>
+    </item>
+    <item>
+      <title>[Robotics] Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning</title>
+      <link>https://arxiv.org/abs/2612.06223v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06223v1</guid>
+      <description>The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no </description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
+      <category>Robotics</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
+    </item>
+    <item>
+      <title>[LLM] A more tailored Google Search that’s uniquely yours</title>
+      <link>https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/</link>
+      <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/</guid>
+      <description>Google Search bar with the text &quot;Personal Intelligence&quot; surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
+      <category>LLM</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">Google AI</source>
+    </item>
+    <item>
+      <title>[Agent] Finding faster quantum algorithms with agents and formal verification</title>
+      <link>https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</guid>
+      <description>Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
+      <category>Agent</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">DeepMind</source>
+    </item>
+    <item>
+      <title>[Vision] Accurate scientific data curation and citation verification with Google Antigravity</title>
+      <link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</guid>
+      <description>New Scientific Literature customizations to turn papers into datasets and verified manuscripts.</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
+      <category>Vision</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">DeepMind</source>
+    </item>
+    <item>
+      <title>[Tool] 3 Gemini holiday trends — and prompts to try</title>
+      <link>https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/</guid>
+      <description>Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on t</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
+      <category>Tool</category>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">Google AI</source>
+    </item>
+    <item>
+      <title>[Audio] Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs</title>
+      <link>https://arxiv.org/abs/2612.06192v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06192v1</guid>
+      <description>Speech language models encode a few seconds of audio as hundreds of acoustic tokens. Predicting several tokens in one forward pass can shorten synthesis, but inserting extra prediction positions during training leaves less room for real speech in each sequence. We introduce Mask-</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
       <category>Audio</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">HF Daily</source>
+      <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
     </item>
     <item>
       <title>[Infra] Introducing H3 Max by fal</title>
       <link>https://blog.fal.ai/introducing-h3-max-by-fal/</link>
       <guid isPermaLink="true">https://blog.fal.ai/introducing-h3-max-by-fal/</guid>
       <description>Announcing H3 Max, a post-trained version of MiniMax H3 developed by fal Research and optimized for maximum speed by fal s inference team. In our human preference evaluations, H3 Max ranks #1 across overall quality, prompt understanding, an</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
       <category>Infra</category>
       <source url="https://juns9990.github.io/vela/vela-prototype.html">fal</source>
     </item>
     <item>
-      <title>[Robotics] DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses</title>
-      <link>https://arxiv.org/abs/2611.34936v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.34936v1</guid>
-      <description>Synthesizing diverse dexterous manipulation policies is challenging: existing simulation-based approaches rely on human demonstrations which are difficult to scale, or use generic reward functions, which provide limited control over the hand-object interactions. We propose DexLin</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
+      <title>[Robotics] Formal Verification of Neural ODE for Safety Evaluation in Autonomous Vehicles</title>
+      <link>https://arxiv.org/abs/2612.06821v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06821v1</guid>
+      <description>Self-driving cars, robots and underwater vehicles are increasingly making decisions using AI models. They work remarkably well, but nobody can guarantee how they react to a situation they have never encountered before, and no amount of testing could cover every case. This thesis </description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
       <category>Robotics</category>
       <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
     </item>
     <item>
-      <title>[Safety] VulnSafe: Measuring Vulnerability-Aware Relational Safety in Large Language Models</title>
-      <link>https://arxiv.org/abs/2611.34819v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.34819v1</guid>
-      <description>Emotionally supportive interactions require large language models not only to avoid overtly harmful content, but also to recognize vulnerability-related risk, regulate their relational stance, preserve user agency, and provide context-appropriate support. Existing safety benchmar</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
-      <category>Safety</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">ArXiv</source>
-    </item>
-    <item>
-      <title>[Tool] EAGLE-4 Technical Deepdive</title>
-      <link>https://blog.fal.ai/eagle-4-technical-deepdive/</link>
-      <guid isPermaLink="true">https://blog.fal.ai/eagle-4-technical-deepdive/</guid>
-      <description>In collaboration with Fireworks and fal, we are releasing a technical analysis of EAGLE-4 alongside a public dataset for benchmarking speculative decoding on creative tasks. Why Speculative Decoding? LLMs generate text auto-regressively, pr</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
-      <category>Tool</category>
-      <source url="https://juns9990.github.io/vela/vela-prototype.html">fal</source>
-    </item>
-    <item>
-      <title>[Featured] One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine</title>
-      <link>https://arxiv.org/abs/2611.34925v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.34925v1</guid>
-      <description>Simulation is essential for marine robotics, yet existing platforms often trade off between visually realistic worlds, high-throughput exper</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
+      <title>[Featured] Paper page - Toward Agentic Robotics: A Large-Scale Study of Harness Design for </title>
+      <link>https://arxiv.org/abs/2611.34778</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.34778</guid>
+      <description>HuggingFace Daily Papers에 큐레이션된 주목받는 논문.</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
       <category>Featured</category>
     </item>
     <item>
-      <title>[Featured] Microsoft Research Focus – Edition #98</title>
-      <link>https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/</link>
-      <guid isPermaLink="true">https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/</guid>
-      <description>What&apos;s new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-y</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
+      <title>[Featured] H3 Max: Built with fal Inference and Training</title>
+      <link>https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/</link>
+      <guid isPermaLink="true">https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/</guid>
+      <description>H3 Max generates a 5-second video in under 3 seconds. In our human preference evaluations against twelve leading video models, it ranks firs</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
       <category>Featured</category>
     </item>
     <item>
-      <title>[Featured] Google Search gets a major upgrade with Gemini 4 Hydrogen</title>
-      <link>https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/</link>
-      <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/</guid>
-      <description>Rotating carousel of cards with text &quot;Gemini 4 Hydrogen&quot; &quot;Now in Google Search&quot; and examples from the Google Search UI</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
+      <title>[Featured] Introducing Tool Retrieval in the Gemini API</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/</guid>
+      <description>Gemini spark on a space background</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
       <category>Featured</category>
     </item>
     <item>
-      <title>[Featured] NVIDIA RTX Spark Compact Desktops Out Now</title>
-      <link>https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/</link>
-      <guid isPermaLink="true">https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/</guid>
-      <description>New NVIDIA RTX Spark compact desktops from ASUS, Dell and MSI are available today, bringing local AI agents, image and video generation, and</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
+      <title>[Featured] TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficien</title>
+      <link>https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/</link>
+      <guid isPermaLink="true">https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/</guid>
+      <description>AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past session</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
       <category>Featured</category>
     </item>
     <item>
-      <title>[Featured] GPT-6 models demonstrate intrinsic protein-design capabilities</title>
-      <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</link>
-      <guid isPermaLink="true">https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</guid>
-      <description>GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.</description>
-      <pubDate>Mon, 30 Nov 2026 11:22:23 +0900</pubDate>
+      <title>[Featured] How agents are reshaping software engineering</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</guid>
+      <description>Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.</description>
+      <pubDate>Mon, 07 Dec 2026 11:12:45 +0900</pubDate>
       <category>Featured</category>
     </item>
   </channel>

@@ -2,10 +2,10 @@
   "version": "v0.23.0",
   "meta": {
     "issue_year": 2026,
-    "issue_week": 49,
-    "monday": "2026-11-30",
-    "next_monday": "2026-12-07",
-    "generated_at": "2026-11-30T11:19:16.017939+09:00"
+    "issue_week": 50,
+    "monday": "2026-12-07",
+    "next_monday": "2026-12-14",
+    "generated_at": "2026-12-07T11:09:33.713136+09:00"
   },
   "domains": [
     {
@@ -32,129 +32,129 @@
   "editorsNote": null,
   "trends": null,
   "numbers": {
-    "raw_collected": 132,
+    "raw_collected": 135,
     "academic_count": 30,
     "industry_count": 15,
-    "fresh_this_week": 25,
-    "top_category": "Agent",
-    "top_score_title": "Introducing AlphaProof Code: a…",
-    "blog_sources": 52,
-    "news_sources": 19
+    "fresh_this_week": 32,
+    "top_category": "LLM",
+    "top_score_title": "The demand for frontier intell…",
+    "blog_sources": 53,
+    "news_sources": 18
   },
   "cover": {
-    "label": "Cover Story · Week 49",
-    "headline": "Attention in transformers, visually explained",
+    "label": "Cover Story · Week 50",
+    "headline": "How might LLMs store facts · MLP 해부",
     "deck": "이번 주 Vela가 추천하는 깊이 있는 강의. 3Blue1Brown의 시그니처.",
     "byline": [
       "By 3BLUE1BROWN",
-      "26:10",
+      "22:43",
       "Curated"
     ],
-    "image": "https://images.unsplash.com/photo-1620207418302-439b387441b0?w=1600&q=80",
-    "videoId": "eMlx5fFNoYc",
+    "image": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=1600&q=80",
+    "videoId": "9-Jl0dxWQs8",
     "credit": "Click image to play"
   },
   "thisMonth": [
     {
-      "date": "NOV 10",
-      "category": "Agent",
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at dep",
-      "deck": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-      "why": "",
-      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=70",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code/"
-    },
-    {
-      "date": "NOV 11",
+      "date": "DEC 02",
       "category": "LLM",
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "deck": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+      "title": "The demand for frontier intelligence",
+      "deck": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilitie",
       "why": "",
-      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=70",
-      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&amp;h=900&amp;fit=fill",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
     },
     {
-      "date": "NOV 18",
+      "date": "NOV 12",
+      "category": "Agent",
+      "title": "Microsoft Research Focus – Edition #98",
+      "deck": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-y",
+      "why": "",
+      "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/ResearchFocus-BlogHeroFeature-1400x788-1-scaled-1.jpg",
+      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/"
+    },
+    {
+      "date": "NOV 24",
       "category": "Vision",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "deck": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the ap",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Goog",
+      "deck": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
       "why": "",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-1440x810.png",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
+      "image": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&q=70",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
     },
     {
-      "date": "NOV 23",
+      "date": "DEC 02",
       "category": "Tool",
-      "title": "Connected intelligence for in-house legal",
-      "deck": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "deck": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle I",
       "why": "",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/40q0vnGDp1zwWuJrVjXtu6/79ebb13b84e11ce1711a27adfd6ffafe/connected-intelligence-for-in-house-legal-cover.png?w=1600&amp;h=900&amp;fit=fill",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&amp;h=900&amp;fit=fill",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest"
     },
     {
-      "date": "NOV 25",
+      "date": "DEC 03",
       "category": "Audio",
-      "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice A",
-      "deck": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constrai",
+      "title": "DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, ",
+      "deck": "Objective. Imagined-speech brain-computer interfaces are evaluated almost entirely on Indo-European languages and on corpora recorded in a s",
       "why": "",
       "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "url": "https://arxiv.org/abs/2611.34920v1"
+      "url": "https://arxiv.org/abs/2612.06184v1"
     },
     {
-      "date": "SEP 17",
-      "category": "Infra",
-      "title": "H3 Max: Built with fal Inference and Training",
-      "deck": "H3 Max generates a 5-second video in under 3 seconds. In our human preference evaluations against twelve leading video models, it ranks firs",
+      "date": "DEC 03",
+      "category": "Safety",
+      "title": "How we measure alignment",
+      "deck": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approac",
       "why": "",
-      "image": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/09/Luma---Template-04---Happy-Hour---Brown.png",
-      "url": "https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/"
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "url": "https://openai.com/index/how-we-measure-alignment"
     }
   ],
   "featured": [
     {
       "label": "Robotics",
-      "title": "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine",
-      "deck": "Simulation is essential for marine robotics, yet existing platforms often trade off between visually realistic worlds, high-throughput exper",
+      "title": "Paper page - Toward Agentic Robotics: A Large-Scale Study of Harness Design for ",
+      "deck": "HuggingFace Daily Papers에 큐레이션된 주목받는 논문.",
       "why": "",
-      "byline": "ARXIV · Shuaijun Liu et al.",
+      "byline": "HF DAILY · Daily Papers",
       "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "url": "https://arxiv.org/abs/2611.34925v1"
+      "url": "https://arxiv.org/abs/2611.34778"
     },
     {
-      "label": "Agent",
-      "title": "Microsoft Research Focus – Edition #98",
-      "deck": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-y",
+      "label": "Infra",
+      "title": "H3 Max: Built with fal Inference and Training",
+      "deck": "H3 Max generates a 5-second video in under 3 seconds. In our human preference evaluations against twelve leading video models, it ranks firs",
       "why": "",
-      "byline": "MICROSOFT RESEARCH · Microsoft Research",
-      "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/ResearchFocus-BlogHeroFeature-1400x788-1-scaled-1.jpg",
-      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/"
+      "byline": "FAL · fal",
+      "image": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/09/Luma---Template-04---Happy-Hour---Brown.png",
+      "url": "https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/"
     },
     {
       "label": "LLM",
-      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-      "deck": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI",
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "deck": "Gemini spark on a space background",
       "why": "",
       "byline": "GOOGLE AI · Google AI",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/HydrogenUI_socialshare.width-1300.png",
-      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.width-1300.png",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+    },
+    {
+      "label": "Agent",
+      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficien",
+      "deck": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past session",
+      "why": "",
+      "byline": "MICROSOFT RESEARCH · Microsoft Research",
+      "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/TokenEconomizer-TWLIFB-1200x627-1.jpg",
+      "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/"
     },
     {
       "label": "Vision",
-      "title": "NVIDIA RTX Spark Compact Desktops Out Now",
-      "deck": "New NVIDIA RTX Spark compact desktops from ASUS, Dell and MSI are available today, bringing local AI agents, image and video generation, and",
+      "title": "How agents are reshaping software engineering",
+      "deck": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
       "why": "",
-      "byline": "NVIDIA · NVIDIA",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/nv-blog-1280x680-2-1.jpg",
-      "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/"
-    },
-    {
-      "label": "Tool",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "deck": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "why": "",
-      "byline": "OPENAI · OpenAI",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/Eg5mCwwaA3KqnznOVCh0n/8e6deaef25fd508d9853ff86a95187c1/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities-social.png?w=1600&amp;h=900&amp;fit=fill",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+      "byline": "GOOGLE AI · Google AI",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
     }
   ],
   "videos": [
@@ -193,25 +193,18 @@
   ],
   "industry": [
     {
-      "date": "NOV 29",
+      "date": "DEC 06",
       "source": "Hacker News",
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "deck": "Hacker News 인기글. 606점 · 296개 댓글.",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "deck": "Hacker News 인기글. 784점 · 290개 댓글.",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
     },
     {
-      "date": "NOV 29",
+      "date": "DEC 06",
       "source": "Hacker News",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "deck": "Hacker News 인기글. 218점 · 150개 댓글.",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
-    },
-    {
-      "date": "NOV 17",
-      "source": "Ars Technica",
-      "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
-      "deck": "AI agent takes unapproved actions even when laptop lid is closed and told not to.",
-      "url": "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/"
+      "title": "The bitter lesson for agent memory",
+      "deck": "Hacker News 인기글. 568점 · 178개 댓글.",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
     },
     {
       "date": "NOV 24",
@@ -221,13 +214,6 @@
       "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
     },
     {
-      "date": "NOV 24",
-      "source": "Wired AI",
-      "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
-      "deck": "A new test assumes AI agents can go rogue—and asks whether they can resist temptation.",
-      "url": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/"
-    },
-    {
       "date": "NOV 25",
       "source": "Ars Technica",
       "title": "Backblaze explains why it's sharing customer information with advertisers",
@@ -235,132 +221,50 @@
       "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
     },
     {
-      "date": "NOV 26",
-      "source": "TechCrunch",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "deck": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
+      "date": "NOV 30",
+      "source": "Ars Technica",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "deck": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
     },
     {
-      "date": "NOV 26",
+      "date": "DEC 03",
       "source": "Wired AI",
-      "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-      "deck": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal age",
-      "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/"
+      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "deck": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/"
+    },
+    {
+      "date": "DEC 05",
+      "source": "TechCrunch",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "deck": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+      "date": "DEC 06",
+      "source": "Hacker News",
+      "title": "LLM UI smells and how to avoid them",
+      "deck": "Hacker News 인기글. 741점 · 283개 댓글.",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
     }
   ],
   "signals": [
     {
-      "id": "dm-dd875e3a",
+      "id": "oai-676fa2e4",
       "source": "blog",
-      "sourceLabel": "DeepMind",
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "abstract": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "published": "2026-11-10",
-      "tags": [
-        "Agent"
-      ],
-      "authors": "DeepMind",
-      "thumb": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=70",
-      "score": 5,
-      "domain": "Agentic"
-    },
-    {
-      "id": "dm-b0558878",
-      "source": "blog",
-      "sourceLabel": "DeepMind",
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "abstract": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-      "published": "2026-11-11",
+      "sourceLabel": "OpenAI",
+      "title": "The demand for frontier intelligence",
+      "abstract": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published": "2026-12-02",
       "tags": [
         "LLM"
       ],
-      "authors": "DeepMind",
-      "thumb": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=70",
-      "score": 4,
-      "domain": "Models"
-    },
-    {
-      "id": "googai-d44535ff",
-      "source": "blog",
-      "sourceLabel": "Google AI",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "abstract": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "published": "2026-11-18",
-      "tags": [
-        "Vision"
-      ],
-      "authors": "Google AI",
-      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-1440x810.png",
-      "score": 4,
-      "domain": "Generative"
-    },
-    {
-      "id": "oai-42019905",
-      "source": "blog",
-      "sourceLabel": "OpenAI",
-      "title": "Connected intelligence for in-house legal",
-      "abstract": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "published": "2026-11-23",
-      "tags": [
-        "Tool"
-      ],
       "authors": "OpenAI",
-      "thumb": "https://images.ctfassets.net/kftzwdyauwt9/40q0vnGDp1zwWuJrVjXtu6/79ebb13b84e11ce1711a27adfd6ffafe/connected-intelligence-for-in-house-legal-cover.png?w=1600&amp;h=900&amp;fit=fill",
-      "score": 4,
-      "domain": "Models"
-    },
-    {
-      "id": "arxiv-2611.34920",
-      "source": "arxiv",
-      "sourceLabel": "ArXiv",
-      "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
-      "abstract": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce $μ$-Bench, a benchmark for joint",
-      "url": "https://arxiv.org/abs/2611.34920v1",
-      "published": "2026-11-25",
-      "tags": [
-        "Audio"
-      ],
-      "authors": "Qihao Lin et al.",
-      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "score": 4,
-      "domain": "Generative"
-    },
-    {
-      "id": "fal-60a4e256",
-      "source": "blog",
-      "sourceLabel": "fal",
-      "title": "H3 Max: Built with fal Inference and Training",
-      "abstract": "H3 Max generates a 5-second video in under 3 seconds. In our human preference evaluations against twelve leading video models, it ranks first on quality, prompt understanding, and aesthetics. Independent benchmarks from Artificial Analysis ",
-      "url": "https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/",
-      "published": "2026-09-17",
-      "tags": [
-        "Infra"
-      ],
-      "authors": "fal",
-      "thumb": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/09/Luma---Template-04---Happy-Hour---Brown.png",
-      "score": 3,
-      "domain": "Models"
-    },
-    {
-      "id": "arxiv-2611.34925",
-      "source": "arxiv",
-      "sourceLabel": "ArXiv",
-      "title": "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics",
-      "abstract": "Simulation is essential for marine robotics, yet existing platforms often trade off between visually realistic worlds, high-throughput experimentation, and ocean-condition realism grounded in real data. We present OneOcean, a data-grounded simulation suite and benchmark built aro",
-      "url": "https://arxiv.org/abs/2611.34925v1",
-      "published": "2026-11-25",
-      "tags": [
-        "Robotics"
-      ],
-      "authors": "Shuaijun Liu et al.",
-      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "score": 3,
-      "domain": "Applied"
+      "thumb": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&amp;h=900&amp;fit=fill",
+      "score": 5,
+      "domain": "Agentic"
     },
     {
       "id": "msr-26091da5",
@@ -379,68 +283,116 @@
       "domain": "Agentic"
     },
     {
-      "id": "googai-3987a872",
+      "id": "dm-26ec2b29",
       "source": "blog",
-      "sourceLabel": "Google AI",
-      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-      "abstract": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI",
-      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-      "published": "2026-11-12",
-      "tags": [
-        "LLM"
-      ],
-      "authors": "Google AI",
-      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/HydrogenUI_socialshare.width-1300.png",
-      "score": 4,
-      "domain": "Models"
-    },
-    {
-      "id": "nvid-00973b1b",
-      "source": "blog",
-      "sourceLabel": "NVIDIA",
-      "title": "NVIDIA RTX Spark Compact Desktops Out Now",
-      "abstract": "New NVIDIA RTX Spark compact desktops from ASUS, Dell and MSI are available today, bringing local AI agents, image and video generation, and model fine-tuning to a dedicated Windows PC. With up to 128GB of unified memory and NVIDIA’s AI sof",
-      "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
-      "published": "2026-11-18",
+      "sourceLabel": "DeepMind",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "abstract": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "published": "2026-11-24",
       "tags": [
         "Vision"
       ],
-      "authors": "NVIDIA",
-      "thumb": "https://blogs.nvidia.com/wp-content/uploads/2026/11/nv-blog-1280x680-2-1.jpg",
+      "authors": "DeepMind",
+      "thumb": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&q=70",
       "score": 4,
       "domain": "Generative"
     },
     {
-      "id": "oai-2fb78c77",
+      "id": "oai-6238cbd6",
       "source": "blog",
       "sourceLabel": "OpenAI",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "abstract": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "published": "2026-11-24",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "abstract": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "published": "2026-12-02",
       "tags": [
         "Tool"
       ],
       "authors": "OpenAI",
-      "thumb": "https://images.ctfassets.net/kftzwdyauwt9/Eg5mCwwaA3KqnznOVCh0n/8e6deaef25fd508d9853ff86a95187c1/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "thumb": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&amp;h=900&amp;fit=fill",
       "score": 4,
-      "domain": "Agentic"
+      "domain": "Models"
     },
     {
-      "id": "apple-0ec0016f",
+      "id": "arxiv-2612.06184",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark",
+      "abstract": "Objective. Imagined-speech brain-computer interfaces are evaluated almost entirely on Indo-European languages and on corpora recorded in a single session. We release DarijaEEG, to our knowledge the first EEG corpus of imagined and articulated speech in Moroccan Darija, together w",
+      "url": "https://arxiv.org/abs/2612.06184v1",
+      "published": "2026-12-03",
+      "tags": [
+        "Audio"
+      ],
+      "authors": "Sanae Belfrouh et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 4,
+      "domain": "Generative"
+    },
+    {
+      "id": "oai-76e8e517",
       "source": "blog",
-      "sourceLabel": "Apple ML",
-      "title": "Theoretical Limits of Language Model Alignment",
-      "abstract": "Language model (LM) alignment improves model outputs to reflect human preferences while preserving the capabilities of the base model. The most common alignment approaches are (i) reinforcement learning, which maximizes the expected reward ",
-      "url": "https://machinelearning.apple.com/research/theoretical-limits-alignment",
-      "published": "2026-11-12",
+      "sourceLabel": "OpenAI",
+      "title": "How we measure alignment",
+      "abstract": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "published": "2026-12-03",
       "tags": [
         "Safety"
       ],
-      "authors": "Apple ML",
-      "thumb": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-      "score": 2,
+      "authors": "OpenAI",
+      "thumb": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "score": 4,
       "domain": "Applied"
+    },
+    {
+      "id": "arxiv-2611.34778",
+      "source": "arxiv",
+      "sourceLabel": "HF Daily",
+      "title": "Paper page - Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
+      "abstract": "HuggingFace Daily Papers에 큐레이션된 주목받는 논문.",
+      "url": "https://arxiv.org/abs/2611.34778",
+      "published": "2026-12-07",
+      "tags": [
+        "Robotics"
+      ],
+      "authors": "Daily Papers",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 4,
+      "domain": "Applied"
+    },
+    {
+      "id": "fal-60a4e256",
+      "source": "blog",
+      "sourceLabel": "fal",
+      "title": "H3 Max: Built with fal Inference and Training",
+      "abstract": "H3 Max generates a 5-second video in under 3 seconds. In our human preference evaluations against twelve leading video models, it ranks first on quality, prompt understanding, and aesthetics. Independent benchmarks from Artificial Analysis ",
+      "url": "https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/",
+      "published": "2026-09-17",
+      "tags": [
+        "Infra"
+      ],
+      "authors": "fal",
+      "thumb": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/09/Luma---Template-04---Happy-Hour---Brown.png",
+      "score": 3,
+      "domain": "Models"
+    },
+    {
+      "id": "googai-4c3ac0be",
+      "source": "blog",
+      "sourceLabel": "Google AI",
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "abstract": "Gemini spark on a space background",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "published": "2026-11-19",
+      "tags": [
+        "LLM"
+      ],
+      "authors": "Google AI",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.width-1300.png",
+      "score": 4,
+      "domain": "Models"
     },
     {
       "id": "msr-a2a3e162",
@@ -459,49 +411,129 @@
       "domain": "Agentic"
     },
     {
-      "id": "googai-235a4588",
+      "id": "googai-73047332",
       "source": "blog",
       "sourceLabel": "Google AI",
-      "title": "Put Gemini to work for you",
-      "abstract": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "published": "2026-11-17",
-      "tags": [
-        "LLM"
-      ],
-      "authors": "Google AI",
-      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566_1.width-1300.png",
-      "score": 4,
-      "domain": "Models"
-    },
-    {
-      "id": "googai-c1fbfa1a",
-      "source": "blog",
-      "sourceLabel": "Google AI",
-      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "abstract": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-      "published": "2026-11-19",
+      "title": "How agents are reshaping software engineering",
+      "abstract": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "published": "2026-11-30",
       "tags": [
         "Vision"
       ],
       "authors": "Google AI",
-      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-1440x810.jpg",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
       "score": 4,
       "domain": "Generative"
     },
     {
-      "id": "arxiv-2611.30723",
+      "id": "oai-a0f10973",
+      "source": "blog",
+      "sourceLabel": "OpenAI",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "abstract": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "published": "2026-12-03",
+      "tags": [
+        "Tool"
+      ],
+      "authors": "OpenAI",
+      "thumb": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&amp;h=900&amp;fit=fill",
+      "score": 4,
+      "domain": "Models"
+    },
+    {
+      "id": "arxiv-2612.06223",
       "source": "arxiv",
-      "sourceLabel": "HF Daily",
-      "title": "Paper page - BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-      "abstract": "HuggingFace Daily Papers에 큐레이션된 주목받는 논문.",
-      "url": "https://arxiv.org/abs/2611.30723",
-      "published": "2026-11-30",
+      "sourceLabel": "ArXiv",
+      "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+      "abstract": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no ",
+      "url": "https://arxiv.org/abs/2612.06223v1",
+      "published": "2026-12-03",
+      "tags": [
+        "Robotics"
+      ],
+      "authors": "Andy Zeyi Liu et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 3,
+      "domain": "Applied"
+    },
+    {
+      "id": "googai-5353a3c7",
+      "source": "blog",
+      "sourceLabel": "Google AI",
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "abstract": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "published": "2026-11-23",
+      "tags": [
+        "LLM"
+      ],
+      "authors": "Google AI",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.width-1300.png",
+      "score": 4,
+      "domain": "Models"
+    },
+    {
+      "id": "dm-39d193b8",
+      "source": "blog",
+      "sourceLabel": "DeepMind",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "abstract": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "published": "2026-11-23",
+      "tags": [
+        "Agent"
+      ],
+      "authors": "DeepMind",
+      "thumb": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=70",
+      "score": 4,
+      "domain": "Agentic"
+    },
+    {
+      "id": "dm-957ec146",
+      "source": "blog",
+      "sourceLabel": "DeepMind",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "abstract": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "published": "2026-12-01",
+      "tags": [
+        "Vision"
+      ],
+      "authors": "DeepMind",
+      "thumb": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&q=70",
+      "score": 4,
+      "domain": "Generative"
+    },
+    {
+      "id": "googai-fb911acb",
+      "source": "blog",
+      "sourceLabel": "Google AI",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "abstract": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on t",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "published": "2026-12-03",
+      "tags": [
+        "Tool"
+      ],
+      "authors": "Google AI",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.width-1300.png",
+      "score": 4,
+      "domain": "Models"
+    },
+    {
+      "id": "arxiv-2612.06192",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs",
+      "abstract": "Speech language models encode a few seconds of audio as hundreds of acoustic tokens. Predicting several tokens in one forward pass can shorten synthesis, but inserting extra prediction positions during training leaves less room for real speech in each sequence. We introduce Mask-",
+      "url": "https://arxiv.org/abs/2612.06192v1",
+      "published": "2026-12-03",
       "tags": [
         "Audio"
       ],
-      "authors": "Daily Papers",
+      "authors": "Haoning Xu et al.",
       "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
       "score": 2,
       "domain": "Generative"
@@ -523,52 +555,20 @@
       "domain": "Models"
     },
     {
-      "id": "arxiv-2611.34936",
+      "id": "arxiv-2612.06821",
       "source": "arxiv",
       "sourceLabel": "ArXiv",
-      "title": "DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses",
-      "abstract": "Synthesizing diverse dexterous manipulation policies is challenging: existing simulation-based approaches rely on human demonstrations which are difficult to scale, or use generic reward functions, which provide limited control over the hand-object interactions. We propose DexLin",
-      "url": "https://arxiv.org/abs/2611.34936v1",
-      "published": "2026-11-25",
+      "title": "Formal Verification of Neural ODE for Safety Evaluation in Autonomous Vehicles",
+      "abstract": "Self-driving cars, robots and underwater vehicles are increasingly making decisions using AI models. They work remarkably well, but nobody can guarantee how they react to a situation they have never encountered before, and no amount of testing could cover every case. This thesis ",
+      "url": "https://arxiv.org/abs/2612.06821v1",
+      "published": "2026-12-04",
       "tags": [
         "Robotics"
       ],
-      "authors": "Meenal Parakh et al.",
+      "authors": "Abdelrahman Sayed Sayed",
       "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "score": 2,
-      "domain": "Applied"
-    },
-    {
-      "id": "arxiv-2611.34819",
-      "source": "arxiv",
-      "sourceLabel": "ArXiv",
-      "title": "VulnSafe: Measuring Vulnerability-Aware Relational Safety in Large Language Models",
-      "abstract": "Emotionally supportive interactions require large language models not only to avoid overtly harmful content, but also to recognize vulnerability-related risk, regulate their relational stance, preserve user agency, and provide context-appropriate support. Existing safety benchmar",
-      "url": "https://arxiv.org/abs/2611.34819v1",
-      "published": "2026-11-25",
-      "tags": [
-        "Safety"
-      ],
-      "authors": "Jiaming Luo et al.",
-      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "score": 2,
-      "domain": "Applied"
-    },
-    {
-      "id": "fal-86b3391f",
-      "source": "blog",
-      "sourceLabel": "fal",
-      "title": "EAGLE-4 Technical Deepdive",
-      "abstract": "In collaboration with Fireworks and fal, we are releasing a technical analysis of EAGLE-4 alongside a public dataset for benchmarking speculative decoding on creative tasks. Why Speculative Decoding? LLMs generate text auto-regressively, pr",
-      "url": "https://blog.fal.ai/eagle-4-technical-deepdive/",
-      "published": "2026-10-20",
-      "tags": [
-        "Tool"
-      ],
-      "authors": "fal",
-      "thumb": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/10/image--8--1.png",
       "score": 3,
-      "domain": "Models"
+      "domain": "Applied"
     }
   ]
 }
