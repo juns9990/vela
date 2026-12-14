@@ -2,10 +2,10 @@
   "version": "v0.23.0",
   "meta": {
     "issue_year": 2026,
-    "issue_week": 50,
-    "monday": "2026-12-07",
-    "next_monday": "2026-12-14",
-    "generated_at": "2026-12-07T11:09:33.713136+09:00"
+    "issue_week": 51,
+    "monday": "2026-12-14",
+    "next_monday": "2026-12-21",
+    "generated_at": "2026-12-14T18:15:07.071104+09:00"
   },
   "domains": [
     {
@@ -29,49 +29,40 @@
       "desc": "로보틱스·응용·정렬과 안전"
     }
   ],
-  "editorsNote": null,
+  "editorsNote": "이번 주 AI는 음성에 시각 응답을 결합해 멀티모달 인터랙션을 가속화한다.",
   "trends": null,
   "numbers": {
-    "raw_collected": 135,
+    "raw_collected": 131,
     "academic_count": 30,
     "industry_count": 15,
-    "fresh_this_week": 32,
-    "top_category": "LLM",
-    "top_score_title": "The demand for frontier intell…",
-    "blog_sources": 53,
-    "news_sources": 18
+    "fresh_this_week": 30,
+    "top_category": "Agent",
+    "top_score_title": "Try your Google AI Ultra plan …",
+    "blog_sources": 55,
+    "news_sources": 17
   },
   "cover": {
-    "label": "Cover Story · Week 50",
-    "headline": "How might LLMs store facts · MLP 해부",
+    "label": "Cover Story · Week 51",
+    "headline": "신경망의 본질 · Deep Learning Chapter 1",
     "deck": "이번 주 Vela가 추천하는 깊이 있는 강의. 3Blue1Brown의 시그니처.",
     "byline": [
       "By 3BLUE1BROWN",
-      "22:43",
+      "18:40",
       "Curated"
     ],
-    "image": "https://images.unsplash.com/photo-1591453089816-0fbb971b454c?w=1600&q=80",
-    "videoId": "9-Jl0dxWQs8",
+    "image": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=1600&q=80",
+    "videoId": "aircAruvnKk",
     "credit": "Click image to play"
   },
   "thisMonth": [
     {
-      "date": "DEC 02",
-      "category": "LLM",
-      "title": "The demand for frontier intelligence",
-      "deck": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilitie",
-      "why": "",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&amp;h=900&amp;fit=fill",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
-    },
-    {
-      "date": "NOV 12",
+      "date": "DEC 09",
       "category": "Agent",
-      "title": "Microsoft Research Focus – Edition #98",
-      "deck": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-y",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "deck": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, ",
       "why": "",
-      "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/ResearchFocus-BlogHeroFeature-1400x788-1-scaled-1.jpg",
-      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/"
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
     },
     {
       "date": "NOV 24",
@@ -83,78 +74,87 @@
       "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
     },
     {
-      "date": "DEC 02",
-      "category": "Tool",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "deck": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle I",
+      "date": "DEC 03",
+      "category": "LLM",
+      "title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+      "deck": "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these ",
       "why": "",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&amp;h=900&amp;fit=fill",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest"
+      "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+      "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning"
     },
     {
-      "date": "DEC 03",
+      "date": "DEC 10",
       "category": "Audio",
-      "title": "DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, ",
-      "deck": "Objective. Imagined-speech brain-computer interfaces are evaluated almost entirely on Indo-European languages and on corpora recorded in a s",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "deck": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
       "why": "",
-      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "url": "https://arxiv.org/abs/2612.06184v1"
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-1440x810.png",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
     },
     {
-      "date": "DEC 03",
-      "category": "Safety",
-      "title": "How we measure alignment",
-      "deck": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approac",
+      "date": "SEP 17",
+      "category": "Infra",
+      "title": "H3 Max: Built with fal Inference and Training",
+      "deck": "H3 Max generates a 5-second video in under 3 seconds. In our human preference evaluations against twelve leading video models, it ranks firs",
       "why": "",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&amp;h=900&amp;fit=fill",
-      "url": "https://openai.com/index/how-we-measure-alignment"
+      "image": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/09/Luma---Template-04---Happy-Hour---Brown.png",
+      "url": "https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/"
+    },
+    {
+      "date": "OCT 20",
+      "category": "Tool",
+      "title": "EAGLE-4 Technical Deepdive",
+      "deck": "In collaboration with Fireworks and fal, we are releasing a technical analysis of EAGLE-4 alongside a public dataset for benchmarking specul",
+      "why": "",
+      "image": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/10/image--8--1.png",
+      "url": "https://blog.fal.ai/eagle-4-technical-deepdive/"
     }
   ],
   "featured": [
     {
       "label": "Robotics",
-      "title": "Paper page - Toward Agentic Robotics: A Large-Scale Study of Harness Design for ",
-      "deck": "HuggingFace Daily Papers에 큐레이션된 주목받는 논문.",
+      "title": "Asymptotically Optimal Sampling-Based Motion Planning by Anytime Incremental Laz",
+      "deck": "Sampling-based motion planning (SBMP) is a dominant paradigm for finding high-quality paths for robots and autonomous systems in high-dimens",
       "why": "",
-      "byline": "HF DAILY · Daily Papers",
+      "byline": "ARXIV · Yi Wang et al.",
       "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "url": "https://arxiv.org/abs/2611.34778"
-    },
-    {
-      "label": "Infra",
-      "title": "H3 Max: Built with fal Inference and Training",
-      "deck": "H3 Max generates a 5-second video in under 3 seconds. In our human preference evaluations against twelve leading video models, it ranks firs",
-      "why": "",
-      "byline": "FAL · fal",
-      "image": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/09/Luma---Template-04---Happy-Hour---Brown.png",
-      "url": "https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/"
-    },
-    {
-      "label": "LLM",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "deck": "Gemini spark on a space background",
-      "why": "",
-      "byline": "GOOGLE AI · Google AI",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.width-1300.png",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+      "url": "https://arxiv.org/abs/2612.18940v1"
     },
     {
       "label": "Agent",
-      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficien",
-      "deck": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past session",
+      "title": "Microsoft Research Focus – Edition #98",
+      "deck": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-y",
       "why": "",
       "byline": "MICROSOFT RESEARCH · Microsoft Research",
-      "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/TokenEconomizer-TWLIFB-1200x627-1.jpg",
-      "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/"
+      "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/ResearchFocus-BlogHeroFeature-1400x788-1-scaled-1.jpg",
+      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/"
     },
     {
       "label": "Vision",
-      "title": "How agents are reshaping software engineering",
-      "deck": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+      "title": "Accurate scientific data curation and citation verification with Google Antigrav",
+      "deck": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "why": "",
+      "byline": "DEEPMIND · DeepMind",
+      "image": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&q=70",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    },
+    {
+      "label": "LLM",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analyti",
+      "deck": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "why": "",
       "byline": "GOOGLE AI · Google AI",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analytics_social_.max-1440x810.png",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+    },
+    {
+      "label": "Safety",
+      "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Ba",
+      "deck": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative ",
+      "why": "",
+      "byline": "ARXIV · Jenny Kunz",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "url": "https://arxiv.org/abs/2612.19027v1"
     }
   ],
   "videos": [
@@ -193,32 +193,11 @@
   ],
   "industry": [
     {
-      "date": "DEC 06",
+      "date": "DEC 12",
       "source": "Hacker News",
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "deck": "Hacker News 인기글. 784점 · 290개 댓글.",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
-    },
-    {
-      "date": "DEC 06",
-      "source": "Hacker News",
-      "title": "The bitter lesson for agent memory",
-      "deck": "Hacker News 인기글. 568점 · 178개 댓글.",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
-    },
-    {
-      "date": "NOV 24",
-      "source": "Ars Technica",
-      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-      "deck": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-      "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
-    },
-    {
-      "date": "NOV 25",
-      "source": "Ars Technica",
-      "title": "Backblaze explains why it's sharing customer information with advertisers",
-      "deck": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
-      "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "deck": "Hacker News 인기글. 587점 · 187개 댓글.",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
     },
     {
       "date": "NOV 30",
@@ -228,58 +207,63 @@
       "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
     },
     {
-      "date": "DEC 03",
+      "date": "DEC 08",
+      "source": "Ars Technica",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "deck": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+    },
+    {
+      "date": "DEC 10",
       "source": "Wired AI",
-      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-      "deck": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/"
+      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "deck": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"
     },
     {
-      "date": "DEC 05",
+      "date": "DEC 10",
+      "source": "Wired AI",
+      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+      "deck": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+      "url": "https://www.wired.com/story/flora-ai-ivy-agent/"
+    },
+    {
+      "date": "DEC 11",
+      "source": "Wired AI",
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "deck": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
+    },
+    {
+      "date": "DEC 12",
       "source": "TechCrunch",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "deck": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "deck": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the ",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
     },
     {
-      "date": "DEC 06",
-      "source": "Hacker News",
-      "title": "LLM UI smells and how to avoid them",
-      "deck": "Hacker News 인기글. 741점 · 283개 댓글.",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+      "date": "DEC 12",
+      "source": "Wired AI",
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "deck": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"
     }
   ],
   "signals": [
     {
-      "id": "oai-676fa2e4",
+      "id": "googai-2b63d573",
       "source": "blog",
-      "sourceLabel": "OpenAI",
-      "title": "The demand for frontier intelligence",
-      "abstract": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "published": "2026-12-02",
-      "tags": [
-        "LLM"
-      ],
-      "authors": "OpenAI",
-      "thumb": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&amp;h=900&amp;fit=fill",
-      "score": 5,
-      "domain": "Agentic"
-    },
-    {
-      "id": "msr-26091da5",
-      "source": "blog",
-      "sourceLabel": "Microsoft Research",
-      "title": "Microsoft Research Focus – Edition #98",
-      "abstract": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The p",
-      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
-      "published": "2026-11-12",
+      "sourceLabel": "Google AI",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "abstract": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "published": "2026-12-09",
       "tags": [
         "Agent"
       ],
-      "authors": "Microsoft Research",
-      "thumb": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/ResearchFocus-BlogHeroFeature-1400x788-1-scaled-1.jpg",
-      "score": 4,
+      "authors": "Google AI",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png",
+      "score": 5,
       "domain": "Agentic"
     },
     {
@@ -299,68 +283,36 @@
       "domain": "Generative"
     },
     {
-      "id": "oai-6238cbd6",
+      "id": "apple-82e2a39e",
       "source": "blog",
-      "sourceLabel": "OpenAI",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "abstract": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "published": "2026-12-02",
+      "sourceLabel": "Apple ML",
+      "title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+      "abstract": "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these models can be costly, and while prompting can be practical for controllability, it offers no continu",
+      "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+      "published": "2026-12-03",
       "tags": [
-        "Tool"
+        "LLM"
       ],
-      "authors": "OpenAI",
-      "thumb": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&amp;h=900&amp;fit=fill",
+      "authors": "Apple ML",
+      "thumb": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
       "score": 4,
       "domain": "Models"
     },
     {
-      "id": "arxiv-2612.06184",
-      "source": "arxiv",
-      "sourceLabel": "ArXiv",
-      "title": "DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark",
-      "abstract": "Objective. Imagined-speech brain-computer interfaces are evaluated almost entirely on Indo-European languages and on corpora recorded in a single session. We release DarijaEEG, to our knowledge the first EEG corpus of imagined and articulated speech in Moroccan Darija, together w",
-      "url": "https://arxiv.org/abs/2612.06184v1",
-      "published": "2026-12-03",
+      "id": "googai-991929d0",
+      "source": "blog",
+      "sourceLabel": "Google AI",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "abstract": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "published": "2026-12-10",
       "tags": [
         "Audio"
       ],
-      "authors": "Sanae Belfrouh et al.",
-      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "authors": "Google AI",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-1440x810.png",
       "score": 4,
       "domain": "Generative"
-    },
-    {
-      "id": "oai-76e8e517",
-      "source": "blog",
-      "sourceLabel": "OpenAI",
-      "title": "How we measure alignment",
-      "abstract": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "published": "2026-12-03",
-      "tags": [
-        "Safety"
-      ],
-      "authors": "OpenAI",
-      "thumb": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&amp;h=900&amp;fit=fill",
-      "score": 4,
-      "domain": "Applied"
-    },
-    {
-      "id": "arxiv-2611.34778",
-      "source": "arxiv",
-      "sourceLabel": "HF Daily",
-      "title": "Paper page - Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
-      "abstract": "HuggingFace Daily Papers에 큐레이션된 주목받는 논문.",
-      "url": "https://arxiv.org/abs/2611.34778",
-      "published": "2026-12-07",
-      "tags": [
-        "Robotics"
-      ],
-      "authors": "Daily Papers",
-      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "score": 4,
-      "domain": "Applied"
     },
     {
       "id": "fal-60a4e256",
@@ -379,114 +331,50 @@
       "domain": "Models"
     },
     {
-      "id": "googai-4c3ac0be",
+      "id": "fal-86b3391f",
       "source": "blog",
-      "sourceLabel": "Google AI",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "abstract": "Gemini spark on a space background",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "published": "2026-11-19",
-      "tags": [
-        "LLM"
-      ],
-      "authors": "Google AI",
-      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.width-1300.png",
-      "score": 4,
-      "domain": "Models"
-    },
-    {
-      "id": "msr-a2a3e162",
-      "source": "blog",
-      "sourceLabel": "Microsoft Research",
-      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
-      "abstract": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It’s a path toward coding agents that learn not only ",
-      "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
-      "published": "2026-11-16",
-      "tags": [
-        "Agent"
-      ],
-      "authors": "Microsoft Research",
-      "thumb": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/TokenEconomizer-TWLIFB-1200x627-1.jpg",
-      "score": 4,
-      "domain": "Agentic"
-    },
-    {
-      "id": "googai-73047332",
-      "source": "blog",
-      "sourceLabel": "Google AI",
-      "title": "How agents are reshaping software engineering",
-      "abstract": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "published": "2026-11-30",
-      "tags": [
-        "Vision"
-      ],
-      "authors": "Google AI",
-      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
-      "score": 4,
-      "domain": "Generative"
-    },
-    {
-      "id": "oai-a0f10973",
-      "source": "blog",
-      "sourceLabel": "OpenAI",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "abstract": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "published": "2026-12-03",
+      "sourceLabel": "fal",
+      "title": "EAGLE-4 Technical Deepdive",
+      "abstract": "In collaboration with Fireworks and fal, we are releasing a technical analysis of EAGLE-4 alongside a public dataset for benchmarking speculative decoding on creative tasks. Why Speculative Decoding? LLMs generate text auto-regressively, pr",
+      "url": "https://blog.fal.ai/eagle-4-technical-deepdive/",
+      "published": "2026-10-20",
       "tags": [
         "Tool"
       ],
-      "authors": "OpenAI",
-      "thumb": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&amp;h=900&amp;fit=fill",
-      "score": 4,
+      "authors": "fal",
+      "thumb": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/10/image--8--1.png",
+      "score": 3,
       "domain": "Models"
     },
     {
-      "id": "arxiv-2612.06223",
+      "id": "arxiv-2612.18940",
       "source": "arxiv",
       "sourceLabel": "ArXiv",
-      "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
-      "abstract": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no ",
-      "url": "https://arxiv.org/abs/2612.06223v1",
-      "published": "2026-12-03",
+      "title": "Asymptotically Optimal Sampling-Based Motion Planning by Anytime Incremental Lazy Bidirectional Heuristic Search",
+      "abstract": "Sampling-based motion planning (SBMP) is a dominant paradigm for finding high-quality paths for robots and autonomous systems in high-dimensional continuous state spaces, yet finding such paths efficiently remains an open challenge.   The main computational burdens are edge colli",
+      "url": "https://arxiv.org/abs/2612.18940v1",
+      "published": "2026-12-11",
       "tags": [
         "Robotics"
       ],
-      "authors": "Andy Zeyi Liu et al.",
+      "authors": "Yi Wang et al.",
       "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
       "score": 3,
       "domain": "Applied"
     },
     {
-      "id": "googai-5353a3c7",
+      "id": "msr-26091da5",
       "source": "blog",
-      "sourceLabel": "Google AI",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "abstract": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "published": "2026-11-23",
-      "tags": [
-        "LLM"
-      ],
-      "authors": "Google AI",
-      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.width-1300.png",
-      "score": 4,
-      "domain": "Models"
-    },
-    {
-      "id": "dm-39d193b8",
-      "source": "blog",
-      "sourceLabel": "DeepMind",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "abstract": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "published": "2026-11-23",
+      "sourceLabel": "Microsoft Research",
+      "title": "Microsoft Research Focus – Edition #98",
+      "abstract": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The p",
+      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+      "published": "2026-11-12",
       "tags": [
         "Agent"
       ],
-      "authors": "DeepMind",
-      "thumb": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=70",
+      "authors": "Microsoft Research",
+      "thumb": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/ResearchFocus-BlogHeroFeature-1400x788-1-scaled-1.jpg",
       "score": 4,
       "domain": "Agentic"
     },
@@ -507,36 +395,100 @@
       "domain": "Generative"
     },
     {
-      "id": "googai-fb911acb",
+      "id": "googai-2baa29c6",
       "source": "blog",
       "sourceLabel": "Google AI",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "abstract": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on t",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "published": "2026-12-03",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "abstract": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "published": "2026-12-08",
       "tags": [
-        "Tool"
+        "LLM"
       ],
       "authors": "Google AI",
-      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.width-1300.png",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analytics_social_.max-1440x810.png",
       "score": 4,
       "domain": "Models"
     },
     {
-      "id": "arxiv-2612.06192",
+      "id": "arxiv-2612.19027",
       "source": "arxiv",
       "sourceLabel": "ArXiv",
-      "title": "Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs",
-      "abstract": "Speech language models encode a few seconds of audio as hundreds of acoustic tokens. Predicting several tokens in one forward pass can shorten synthesis, but inserting extra prediction positions during training leaves less room for real speech in each sequence. We introduce Mask-",
-      "url": "https://arxiv.org/abs/2612.06192v1",
-      "published": "2026-12-03",
+      "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+      "abstract": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words wit",
+      "url": "https://arxiv.org/abs/2612.19027v1",
+      "published": "2026-12-11",
       "tags": [
-        "Audio"
+        "Safety"
       ],
-      "authors": "Haoning Xu et al.",
+      "authors": "Jenny Kunz",
       "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
       "score": 2,
+      "domain": "Applied"
+    },
+    {
+      "id": "arxiv-2612.18892",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines",
+      "abstract": "A chest CT report documents the examination and guides patient care, so it must state accurately which abnormalities are present, where they lie, and how large they are. Yet 3D CT report generation benchmarks mostly score findings alone and rarely include reference points showing",
+      "url": "https://arxiv.org/abs/2612.18892v1",
+      "published": "2026-12-11",
+      "tags": [
+        "Tool"
+      ],
+      "authors": "Maulik Chevli et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 3,
+      "domain": "Models"
+    },
+    {
+      "id": "msr-a2a3e162",
+      "source": "blog",
+      "sourceLabel": "Microsoft Research",
+      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
+      "abstract": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It’s a path toward coding agents that learn not only ",
+      "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+      "published": "2026-11-16",
+      "tags": [
+        "Agent"
+      ],
+      "authors": "Microsoft Research",
+      "thumb": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/TokenEconomizer-TWLIFB-1200x627-1.jpg",
+      "score": 4,
+      "domain": "Agentic"
+    },
+    {
+      "id": "apple-73730675",
+      "source": "blog",
+      "sourceLabel": "Apple ML",
+      "title": "FastFrames: Video Generation at Interactive Latency",
+      "abstract": "Autoregressive video diffusion models generate frames based on new observations and inputs, making them a promising medium for interactive visual experiences. However, existing models can be orders of magnitude too slow for fluid interactio",
+      "url": "https://machinelearning.apple.com/research/fastframes-video-generation",
+      "published": "2026-12-03",
+      "tags": [
+        "Vision"
+      ],
+      "authors": "Apple ML",
+      "thumb": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+      "score": 4,
       "domain": "Generative"
+    },
+    {
+      "id": "oai-0eb598ac",
+      "source": "blog",
+      "sourceLabel": "OpenAI",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "abstract": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "published": "2026-12-09",
+      "tags": [
+        "LLM"
+      ],
+      "authors": "OpenAI",
+      "thumb": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "score": 4,
+      "domain": "Models"
     },
     {
       "id": "fal-c7076821",
@@ -555,20 +507,68 @@
       "domain": "Models"
     },
     {
-      "id": "arxiv-2612.06821",
-      "source": "arxiv",
-      "sourceLabel": "ArXiv",
-      "title": "Formal Verification of Neural ODE for Safety Evaluation in Autonomous Vehicles",
-      "abstract": "Self-driving cars, robots and underwater vehicles are increasingly making decisions using AI models. They work remarkably well, but nobody can guarantee how they react to a situation they have never encountered before, and no amount of testing could cover every case. This thesis ",
-      "url": "https://arxiv.org/abs/2612.06821v1",
-      "published": "2026-12-04",
+      "id": "nvid-c1c842cc",
+      "source": "blog",
+      "sourceLabel": "NVIDIA",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "abstract": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside ",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "published": "2026-12-07",
       "tags": [
         "Robotics"
       ],
-      "authors": "Abdelrahman Sayed Sayed",
-      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "score": 3,
+      "authors": "NVIDIA",
+      "thumb": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-scaled.jpg",
+      "score": 2,
       "domain": "Applied"
+    },
+    {
+      "id": "arxiv-2612.18852",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions",
+      "abstract": "Language models are increasingly considered for internal healthcare work such as documentation, care coordination, utilization review and medication reconciliation, where a request that begins as routine can be gradually reframed, escalated or expanded beyond what the task requir",
+      "url": "https://arxiv.org/abs/2612.18852v1",
+      "published": "2026-12-11",
+      "tags": [
+        "Safety"
+      ],
+      "authors": "Sarwat Zabeen et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 2,
+      "domain": "Applied"
+    },
+    {
+      "id": "dm-39d193b8",
+      "source": "blog",
+      "sourceLabel": "DeepMind",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "abstract": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "published": "2026-11-23",
+      "tags": [
+        "Agent"
+      ],
+      "authors": "DeepMind",
+      "thumb": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=70",
+      "score": 4,
+      "domain": "Agentic"
+    },
+    {
+      "id": "googai-fc74bcb5",
+      "source": "blog",
+      "sourceLabel": "Google AI",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "abstract": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "published": "2026-12-08",
+      "tags": [
+        "Vision"
+      ],
+      "authors": "Google AI",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-1440x810.png",
+      "score": 4,
+      "domain": "Agentic"
     }
   ]
 }

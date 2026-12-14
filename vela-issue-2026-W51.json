@@ -1,0 +1,574 @@
+{
+  "version": "v0.23.0",
+  "meta": {
+    "issue_year": 2026,
+    "issue_week": 51,
+    "monday": "2026-12-14",
+    "next_monday": "2026-12-21",
+    "generated_at": "2026-12-14T18:15:07.071104+09:00"
+  },
+  "domains": [
+    {
+      "key": "Generative",
+      "label": "Generative AI",
+      "desc": "이미지·영상·음성 생성과 멀티모달"
+    },
+    {
+      "key": "Agentic",
+      "label": "Agents & Reasoning",
+      "desc": "자율 에이전트와 추론 능력"
+    },
+    {
+      "key": "Models",
+      "label": "Models & Infra",
+      "desc": "언어모델·학습·서빙 인프라"
+    },
+    {
+      "key": "Applied",
+      "label": "Applied & Safety",
+      "desc": "로보틱스·응용·정렬과 안전"
+    }
+  ],
+  "editorsNote": "이번 주 AI는 음성에 시각 응답을 결합해 멀티모달 인터랙션을 가속화한다.",
+  "trends": null,
+  "numbers": {
+    "raw_collected": 131,
+    "academic_count": 30,
+    "industry_count": 15,
+    "fresh_this_week": 30,
+    "top_category": "Agent",
+    "top_score_title": "Try your Google AI Ultra plan …",
+    "blog_sources": 55,
+    "news_sources": 17
+  },
+  "cover": {
+    "label": "Cover Story · Week 51",
+    "headline": "신경망의 본질 · Deep Learning Chapter 1",
+    "deck": "이번 주 Vela가 추천하는 깊이 있는 강의. 3Blue1Brown의 시그니처.",
+    "byline": [
+      "By 3BLUE1BROWN",
+      "18:40",
+      "Curated"
+    ],
+    "image": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=1600&q=80",
+    "videoId": "aircAruvnKk",
+    "credit": "Click image to play"
+  },
+  "thisMonth": [
+    {
+      "date": "DEC 09",
+      "category": "Agent",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "deck": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, ",
+      "why": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "date": "NOV 24",
+      "category": "Vision",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Goog",
+      "deck": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "why": "",
+      "image": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&q=70",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+    },
+    {
+      "date": "DEC 03",
+      "category": "LLM",
+      "title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+      "deck": "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these ",
+      "why": "",
+      "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+      "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning"
+    },
+    {
+      "date": "DEC 10",
+      "category": "Audio",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "deck": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "why": "",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-1440x810.png",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+    },
+    {
+      "date": "SEP 17",
+      "category": "Infra",
+      "title": "H3 Max: Built with fal Inference and Training",
+      "deck": "H3 Max generates a 5-second video in under 3 seconds. In our human preference evaluations against twelve leading video models, it ranks firs",
+      "why": "",
+      "image": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/09/Luma---Template-04---Happy-Hour---Brown.png",
+      "url": "https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/"
+    },
+    {
+      "date": "OCT 20",
+      "category": "Tool",
+      "title": "EAGLE-4 Technical Deepdive",
+      "deck": "In collaboration with Fireworks and fal, we are releasing a technical analysis of EAGLE-4 alongside a public dataset for benchmarking specul",
+      "why": "",
+      "image": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/10/image--8--1.png",
+      "url": "https://blog.fal.ai/eagle-4-technical-deepdive/"
+    }
+  ],
+  "featured": [
+    {
+      "label": "Robotics",
+      "title": "Asymptotically Optimal Sampling-Based Motion Planning by Anytime Incremental Laz",
+      "deck": "Sampling-based motion planning (SBMP) is a dominant paradigm for finding high-quality paths for robots and autonomous systems in high-dimens",
+      "why": "",
+      "byline": "ARXIV · Yi Wang et al.",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "url": "https://arxiv.org/abs/2612.18940v1"
+    },
+    {
+      "label": "Agent",
+      "title": "Microsoft Research Focus – Edition #98",
+      "deck": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-y",
+      "why": "",
+      "byline": "MICROSOFT RESEARCH · Microsoft Research",
+      "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/ResearchFocus-BlogHeroFeature-1400x788-1-scaled-1.jpg",
+      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/"
+    },
+    {
+      "label": "Vision",
+      "title": "Accurate scientific data curation and citation verification with Google Antigrav",
+      "deck": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "why": "",
+      "byline": "DEEPMIND · DeepMind",
+      "image": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&q=70",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    },
+    {
+      "label": "LLM",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analyti",
+      "deck": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "why": "",
+      "byline": "GOOGLE AI · Google AI",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analytics_social_.max-1440x810.png",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+    },
+    {
+      "label": "Safety",
+      "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Ba",
+      "deck": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative ",
+      "why": "",
+      "byline": "ARXIV · Jenny Kunz",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "url": "https://arxiv.org/abs/2612.19027v1"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Let's build GPT — 처음부터 만드는 GPT",
+      "byline": "Andrej Karpathy",
+      "duration": "1:56:20",
+      "videoId": "kCc8FmEb1nY",
+      "source": "YouTube",
+      "thumb": "https://i.ytimg.com/vi/kCc8FmEb1nY/hqdefault.jpg"
+    },
+    {
+      "title": "[1시간] LLM 입문 강의",
+      "byline": "Andrej Karpathy",
+      "duration": "59:48",
+      "videoId": "zjkBMFhNj_g",
+      "source": "YouTube",
+      "thumb": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault.jpg"
+    },
+    {
+      "title": "But what is a GPT? — 트랜스포머 시각 입문",
+      "byline": "3Blue1Brown",
+      "duration": "27:14",
+      "videoId": "wjZofJX0v4M",
+      "source": "YouTube",
+      "thumb": "https://i.ytimg.com/vi/wjZofJX0v4M/hqdefault.jpg"
+    },
+    {
+      "title": "신경망의 본질 — Deep Learning Chapter 1",
+      "byline": "3Blue1Brown",
+      "duration": "18:40",
+      "videoId": "aircAruvnKk",
+      "source": "YouTube",
+      "thumb": "https://i.ytimg.com/vi/aircAruvnKk/hqdefault.jpg"
+    }
+  ],
+  "industry": [
+    {
+      "date": "DEC 12",
+      "source": "Hacker News",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "deck": "Hacker News 인기글. 587점 · 187개 댓글.",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+    },
+    {
+      "date": "NOV 30",
+      "source": "Ars Technica",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "deck": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+    },
+    {
+      "date": "DEC 08",
+      "source": "Ars Technica",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "deck": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+    },
+    {
+      "date": "DEC 10",
+      "source": "Wired AI",
+      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "deck": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"
+    },
+    {
+      "date": "DEC 10",
+      "source": "Wired AI",
+      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+      "deck": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+      "url": "https://www.wired.com/story/flora-ai-ivy-agent/"
+    },
+    {
+      "date": "DEC 11",
+      "source": "Wired AI",
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "deck": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
+    },
+    {
+      "date": "DEC 12",
+      "source": "TechCrunch",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "deck": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the ",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    },
+    {
+      "date": "DEC 12",
+      "source": "Wired AI",
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "deck": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"
+    }
+  ],
+  "signals": [
+    {
+      "id": "googai-2b63d573",
+      "source": "blog",
+      "sourceLabel": "Google AI",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "abstract": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "published": "2026-12-09",
+      "tags": [
+        "Agent"
+      ],
+      "authors": "Google AI",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png",
+      "score": 5,
+      "domain": "Agentic"
+    },
+    {
+      "id": "dm-26ec2b29",
+      "source": "blog",
+      "sourceLabel": "DeepMind",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "abstract": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "published": "2026-11-24",
+      "tags": [
+        "Vision"
+      ],
+      "authors": "DeepMind",
+      "thumb": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&q=70",
+      "score": 4,
+      "domain": "Generative"
+    },
+    {
+      "id": "apple-82e2a39e",
+      "source": "blog",
+      "sourceLabel": "Apple ML",
+      "title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+      "abstract": "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these models can be costly, and while prompting can be practical for controllability, it offers no continu",
+      "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+      "published": "2026-12-03",
+      "tags": [
+        "LLM"
+      ],
+      "authors": "Apple ML",
+      "thumb": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+      "score": 4,
+      "domain": "Models"
+    },
+    {
+      "id": "googai-991929d0",
+      "source": "blog",
+      "sourceLabel": "Google AI",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "abstract": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "published": "2026-12-10",
+      "tags": [
+        "Audio"
+      ],
+      "authors": "Google AI",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-1440x810.png",
+      "score": 4,
+      "domain": "Generative"
+    },
+    {
+      "id": "fal-60a4e256",
+      "source": "blog",
+      "sourceLabel": "fal",
+      "title": "H3 Max: Built with fal Inference and Training",
+      "abstract": "H3 Max generates a 5-second video in under 3 seconds. In our human preference evaluations against twelve leading video models, it ranks first on quality, prompt understanding, and aesthetics. Independent benchmarks from Artificial Analysis ",
+      "url": "https://blog.fal.ai/h3-max-built-with-fal-inference-and-training/",
+      "published": "2026-09-17",
+      "tags": [
+        "Infra"
+      ],
+      "authors": "fal",
+      "thumb": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/09/Luma---Template-04---Happy-Hour---Brown.png",
+      "score": 3,
+      "domain": "Models"
+    },
+    {
+      "id": "fal-86b3391f",
+      "source": "blog",
+      "sourceLabel": "fal",
+      "title": "EAGLE-4 Technical Deepdive",
+      "abstract": "In collaboration with Fireworks and fal, we are releasing a technical analysis of EAGLE-4 alongside a public dataset for benchmarking speculative decoding on creative tasks. Why Speculative Decoding? LLMs generate text auto-regressively, pr",
+      "url": "https://blog.fal.ai/eagle-4-technical-deepdive/",
+      "published": "2026-10-20",
+      "tags": [
+        "Tool"
+      ],
+      "authors": "fal",
+      "thumb": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/size/w1200/2026/10/image--8--1.png",
+      "score": 3,
+      "domain": "Models"
+    },
+    {
+      "id": "arxiv-2612.18940",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "Asymptotically Optimal Sampling-Based Motion Planning by Anytime Incremental Lazy Bidirectional Heuristic Search",
+      "abstract": "Sampling-based motion planning (SBMP) is a dominant paradigm for finding high-quality paths for robots and autonomous systems in high-dimensional continuous state spaces, yet finding such paths efficiently remains an open challenge.   The main computational burdens are edge colli",
+      "url": "https://arxiv.org/abs/2612.18940v1",
+      "published": "2026-12-11",
+      "tags": [
+        "Robotics"
+      ],
+      "authors": "Yi Wang et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 3,
+      "domain": "Applied"
+    },
+    {
+      "id": "msr-26091da5",
+      "source": "blog",
+      "sourceLabel": "Microsoft Research",
+      "title": "Microsoft Research Focus – Edition #98",
+      "abstract": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The p",
+      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+      "published": "2026-11-12",
+      "tags": [
+        "Agent"
+      ],
+      "authors": "Microsoft Research",
+      "thumb": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/ResearchFocus-BlogHeroFeature-1400x788-1-scaled-1.jpg",
+      "score": 4,
+      "domain": "Agentic"
+    },
+    {
+      "id": "dm-957ec146",
+      "source": "blog",
+      "sourceLabel": "DeepMind",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "abstract": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "published": "2026-12-01",
+      "tags": [
+        "Vision"
+      ],
+      "authors": "DeepMind",
+      "thumb": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&q=70",
+      "score": 4,
+      "domain": "Generative"
+    },
+    {
+      "id": "googai-2baa29c6",
+      "source": "blog",
+      "sourceLabel": "Google AI",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "abstract": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "published": "2026-12-08",
+      "tags": [
+        "LLM"
+      ],
+      "authors": "Google AI",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analytics_social_.max-1440x810.png",
+      "score": 4,
+      "domain": "Models"
+    },
+    {
+      "id": "arxiv-2612.19027",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+      "abstract": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words wit",
+      "url": "https://arxiv.org/abs/2612.19027v1",
+      "published": "2026-12-11",
+      "tags": [
+        "Safety"
+      ],
+      "authors": "Jenny Kunz",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 2,
+      "domain": "Applied"
+    },
+    {
+      "id": "arxiv-2612.18892",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines",
+      "abstract": "A chest CT report documents the examination and guides patient care, so it must state accurately which abnormalities are present, where they lie, and how large they are. Yet 3D CT report generation benchmarks mostly score findings alone and rarely include reference points showing",
+      "url": "https://arxiv.org/abs/2612.18892v1",
+      "published": "2026-12-11",
+      "tags": [
+        "Tool"
+      ],
+      "authors": "Maulik Chevli et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 3,
+      "domain": "Models"
+    },
+    {
+      "id": "msr-a2a3e162",
+      "source": "blog",
+      "sourceLabel": "Microsoft Research",
+      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
+      "abstract": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It’s a path toward coding agents that learn not only ",
+      "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+      "published": "2026-11-16",
+      "tags": [
+        "Agent"
+      ],
+      "authors": "Microsoft Research",
+      "thumb": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/TokenEconomizer-TWLIFB-1200x627-1.jpg",
+      "score": 4,
+      "domain": "Agentic"
+    },
+    {
+      "id": "apple-73730675",
+      "source": "blog",
+      "sourceLabel": "Apple ML",
+      "title": "FastFrames: Video Generation at Interactive Latency",
+      "abstract": "Autoregressive video diffusion models generate frames based on new observations and inputs, making them a promising medium for interactive visual experiences. However, existing models can be orders of magnitude too slow for fluid interactio",
+      "url": "https://machinelearning.apple.com/research/fastframes-video-generation",
+      "published": "2026-12-03",
+      "tags": [
+        "Vision"
+      ],
+      "authors": "Apple ML",
+      "thumb": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+      "score": 4,
+      "domain": "Generative"
+    },
+    {
+      "id": "oai-0eb598ac",
+      "source": "blog",
+      "sourceLabel": "OpenAI",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "abstract": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "published": "2026-12-09",
+      "tags": [
+        "LLM"
+      ],
+      "authors": "OpenAI",
+      "thumb": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "score": 4,
+      "domain": "Models"
+    },
+    {
+      "id": "fal-c7076821",
+      "source": "blog",
+      "sourceLabel": "fal",
+      "title": "Introducing H3 Max by fal",
+      "abstract": "Announcing H3 Max, a post-trained version of MiniMax H3 developed by fal Research and optimized for maximum speed by fal s inference team. In our human preference evaluations, H3 Max ranks #1 across overall quality, prompt understanding, an",
+      "url": "https://blog.fal.ai/introducing-h3-max-by-fal/",
+      "published": "2026-08-27",
+      "tags": [
+        "Infra"
+      ],
+      "authors": "fal",
+      "thumb": "https://storage.ghost.io/c/0e/15/0e15ee8a-bd95-4b71-9258-950f77f4d196/content/images/2026/08/fal-glitch-dust-1080x1080-1787861178159.png",
+      "score": 2,
+      "domain": "Models"
+    },
+    {
+      "id": "nvid-c1c842cc",
+      "source": "blog",
+      "sourceLabel": "NVIDIA",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "abstract": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside ",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "published": "2026-12-07",
+      "tags": [
+        "Robotics"
+      ],
+      "authors": "NVIDIA",
+      "thumb": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-scaled.jpg",
+      "score": 2,
+      "domain": "Applied"
+    },
+    {
+      "id": "arxiv-2612.18852",
+      "source": "arxiv",
+      "sourceLabel": "ArXiv",
+      "title": "Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions",
+      "abstract": "Language models are increasingly considered for internal healthcare work such as documentation, care coordination, utilization review and medication reconciliation, where a request that begins as routine can be gradually reframed, escalated or expanded beyond what the task requir",
+      "url": "https://arxiv.org/abs/2612.18852v1",
+      "published": "2026-12-11",
+      "tags": [
+        "Safety"
+      ],
+      "authors": "Sarwat Zabeen et al.",
+      "thumb": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 2,
+      "domain": "Applied"
+    },
+    {
+      "id": "dm-39d193b8",
+      "source": "blog",
+      "sourceLabel": "DeepMind",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "abstract": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "published": "2026-11-23",
+      "tags": [
+        "Agent"
+      ],
+      "authors": "DeepMind",
+      "thumb": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=70",
+      "score": 4,
+      "domain": "Agentic"
+    },
+    {
+      "id": "googai-fc74bcb5",
+      "source": "blog",
+      "sourceLabel": "Google AI",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "abstract": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "published": "2026-12-08",
+      "tags": [
+        "Vision"
+      ],
+      "authors": "Google AI",
+      "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-1440x810.png",
+      "score": 4,
+      "domain": "Agentic"
+    }
+  ]
+}

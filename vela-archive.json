@@ -2,6 +2,14 @@
   "version": "1.0",
   "issues": [
     {
+      "file": "vela-issue-2026-W51.json",
+      "year": 2026,
+      "week": 51,
+      "monday": "2026-12-14",
+      "headline": "신경망의 본질 · Deep Learning Chapter 1",
+      "signal_count": 20
+    },
+    {
       "file": "vela-issue-2026-W50.json",
       "year": 2026,
       "week": 50,
@@ -274,5 +282,5 @@
       "signal_count": 8
     }
   ],
-  "updated_at": "2026-12-07T11:12:45.778903+09:00"
+  "updated_at": "2026-12-14T18:17:16.242166+09:00"
 }
